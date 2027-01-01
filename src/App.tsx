@@ -17,7 +17,7 @@ import { ProcessSection } from './components/ProcessSection';
 import { Services } from './components/Services';
 import { Testimonials } from './components/Testimonials';
 import { WhatsAppFloat } from './components/WhatsAppFloat';
-import { Language } from './data/translations';
+import { Language, SITE_COPY } from './data/translations';
 import { initAnalytics, trackEvent, trackPageView } from './lib/analytics';
 import {
   applySeoMetadata,
@@ -42,7 +42,7 @@ function readInitialState(): { language: Language; route: SeoRouteId } {
   try {
     const saved = window.localStorage.getItem(STORAGE_KEY);
     return {
-      language: saved === 'en' ? 'en' : 'pt',
+      language: saved === 'en' ? 'en' : saved === 'es' ? 'es' : 'pt',
       route: resolved.route,
     };
   } catch {
@@ -140,13 +140,19 @@ export default function App() {
 
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen bg-white text-[#171725]">
+      <div className="min-h-screen overflow-x-clip bg-white text-[#171725]">
+        <a
+          href="#main-content"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-[#17182B] focus:px-4 focus:py-2.5 focus:text-sm focus:font-semibold focus:text-white focus:shadow-lg"
+        >
+          {SITE_COPY[language].skipToContent}
+        </a>
         <Header
           language={language}
           onLanguageChange={handleLanguageChange}
           onNavigate={handleNavigate}
         />
-        <main>
+        <main id="main-content">
           <Hero
             language={language}
             onLanguageChange={handleLanguageChange}

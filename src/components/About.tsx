@@ -24,7 +24,7 @@ export function About({ language, onNavigate }: AboutProps) {
 
   return (
     <section id="sobre" className="bg-white py-12 sm:py-14 lg:py-16">
-      <div className="mx-auto max-w-6xl px-6 lg:px-8">
+      <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
           {/* Left institutional narrative */}
           <motion.div

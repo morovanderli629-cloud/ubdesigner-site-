@@ -51,7 +51,12 @@ export function trackPageView(path: string, title: string): void {
 }
 
 export function trackEvent(
-  eventName: 'whatsapp_click' | 'generate_lead' | 'language_change' | 'email_click',
+  eventName:
+    | 'whatsapp_click'
+    | 'generate_lead'
+    | 'language_change'
+    | 'email_click'
+    | 'quote_cta_click',
   params: Record<string, string> = {}
 ): void {
   if (!initialized || typeof window === 'undefined' || !window.gtag) {

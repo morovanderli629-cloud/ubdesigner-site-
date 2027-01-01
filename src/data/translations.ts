@@ -1,13 +1,15 @@
-export type Language = 'pt' | 'en';
+export type Language = 'pt' | 'en' | 'es';
+export type Currency = 'BRL' | 'EUR';
 
 export const CONTACT = {
-  brand: 'UB Design',
+  brand: 'UB Designer',
   whatsappNumber: '5541996234270',
   whatsappDisplay: '+55 (41) 99623-4270',
   email: 'UBdesigner0@gmail.com',
   location: {
     pt: 'Curitiba – Paraná – Brasil',
     en: 'Curitiba – Paraná – Brazil',
+    es: 'Curitiba – Paraná – Brasil',
   },
 };
 
@@ -28,6 +30,7 @@ export const HERO_MEDIA = {
     alt: {
       pt: 'Estúdio de web design profissional UB Designer em Curitiba exibindo criação de site em azul-marinho e branco',
       en: 'UB Designer studio monitor displaying a custom professional website design in navy and white',
+      es: 'Monitor del estudio UB Designer mostrando un diseño de sitio web profesional en azul marino y blanco',
     },
   },
   tabletMobile: {
@@ -38,6 +41,7 @@ export const HERO_MEDIA = {
     alt: {
       pt: 'Desenvolvimento de loja virtual responsiva em tablet e smartphone para empresas',
       en: 'Responsive e-commerce website development showcased on tablet and smartphone',
+      es: 'Desarrollo de tienda online adaptable en tablet y smartphone para empresas',
     },
   },
   mobileGrid: {
@@ -48,6 +52,7 @@ export const HERO_MEDIA = {
     alt: {
       pt: 'Dois smartphones exibindo interfaces de web design profissional criadas pela UB Designer',
       en: 'Two smartphones displaying minimalist editorial layouts created by UB Designer',
+      es: 'Dos smartphones mostrando interfaces de diseño web profesional creadas por UB Designer',
     },
   },
 };
@@ -90,34 +95,42 @@ export const CONCEPT_PROJECTS: ConceptProject[] = [
     title: {
       pt: 'Portal institucional para empresa de serviços B2B',
       en: 'Corporate portal for a B2B services company',
+      es: 'Portal institucional para empresa de servicios B2B',
     },
     categoryLabel: {
       pt: 'Sites Profissionais',
       en: 'Professional Websites',
+      es: 'Sitios Profesionales',
     },
     deviceLabel: {
       pt: 'Computador e celular',
       en: 'Desktop & mobile',
+      es: 'Ordenador y móvil',
     },
     summary: {
       pt: 'Demonstração conceitual de criação de sites para empresas que precisam comunicar serviços complexos com clareza, sobriedade e navegação objetiva.',
       en: 'Concept demonstration of corporate website design built for businesses that need to communicate complex services with clarity, poise, and focused navigation.',
+      es: 'Demostración conceptual de creación de sitios web para empresas que necesitan comunicar servicios complejos con claridad, sobriedad y navegación directa.',
     },
     objective: {
       pt: 'Demonstrar como uma arquitetura de conteúdo bem organizada e uma paleta em azul-marinho, branco e prata fortalecem a credibilidade institucional e simplificam pedidos de orçamento.',
       en: 'Demonstrate how organized content architecture and a navy, white, and silver palette reinforce corporate credibility and streamline quote requests.',
+      es: 'Demostrar cómo una arquitectura de contenido bien organizada y una paleta sobria fortalecen la credibilidad institucional y facilitan las solicitudes de presupuesto.',
     },
     solution: {
       pt: 'Grid editorial equilibrado, hierarquia tipográfica de alto contraste, menu limpo em uma única linha e chamadas estratégicas para WhatsApp e e-mail.',
       en: 'Balanced editorial grid, high-contrast typographic hierarchy, clean single-row menu, and strategic calls to action via WhatsApp and email.',
+      es: 'Cuadrícula editorial equilibrada, jerarquía tipográfica de alto contraste, menú limpio en una sola línea y llamadas estratégicas a WhatsApp y correo.',
     },
     services: {
       pt: ['Arquitetura UX/UI', 'Design responsivo', 'Desenvolvimento de sites', 'Estrutura de SEO'],
       en: ['UX/UI architecture', 'Responsive design', 'Website development', 'SEO structure'],
+      es: ['Arquitectura UX/UI', 'Diseño adaptable', 'Desarrollo web', 'Estructura SEO'],
     },
     imageAlt: {
       pt: 'Mockup conceitual de criação de site profissional para empresa B2B em notebook azul-marinho e branco',
       en: 'Concept laptop mockup showing corporate website development in navy and white',
+      es: 'Mockup conceptual de diseño de sitio web corporativo para empresa B2B en portátil',
     },
   },
   {
@@ -131,34 +144,42 @@ export const CONCEPT_PROJECTS: ConceptProject[] = [
     title: {
       pt: 'Loja virtual minimalista para marca de produtos',
       en: 'Minimalist online store for a product brand',
+      es: 'Tienda online minimalista para marca de productos',
     },
     categoryLabel: {
       pt: 'Lojas Virtuais',
       en: 'E-commerce',
+      es: 'Tiendas Online',
     },
     deviceLabel: {
       pt: 'Tablet e celular',
       en: 'Tablet & mobile',
+      es: 'Tablet y móvil',
     },
     summary: {
       pt: 'Estudo visual de e-commerce planejado primeiro para dispositivos móveis, com vitrine limpa, leitura clara de preços e experiência de compra fluida.',
       en: 'Mobile-first e-commerce website design study featuring a clean storefront, crisp pricing hierarchy, and a smooth buying journey.',
+      es: 'Estudio visual de comercio electrónico diseñado primero para móviles, con escaparate limpio, precios claros y una experiencia de compra fluida.',
     },
     objective: {
       pt: 'Ilustrar como fotografia organizada, bom espaçamento e botões de ação objetivos tornam a navegação mais confortável em telas menores.',
       en: 'Illustrate how organized photography, balanced spacing, and clear action buttons make browsing comfortable on smaller screens.',
+      es: 'Mostrar cómo la fotografía organizada, el buen espaciado y los botones claros facilitan la navegación en pantallas pequeñas.',
     },
     solution: {
       pt: 'Layout adaptativo para tablet e smartphone, catálogo categorizado, contraste acessível e acesso direto aos detalhes do produto e ao carrinho.',
       en: 'Adaptive layout for tablet and smartphone, structured catalog, accessible contrast, and direct access to product details and cart.',
+      es: 'Diseño adaptable para tablet y móvil, catálogo organizado por categorías, contraste accesible y acceso directo al producto y carrito.',
     },
     services: {
       pt: ['Design de e-commerce', 'Experiência mobile-first', 'Interface de catálogo'],
       en: ['E-commerce design', 'Mobile-first UX', 'Catalog interface'],
+      es: ['Diseño de e-commerce', 'Experiencia mobile-first', 'Interfaz de catálogo'],
     },
     imageAlt: {
       pt: 'Mockup conceitual de desenvolvimento de loja virtual responsiva em tablet e smartphone',
       en: 'Concept tablet and smartphone mockup showing responsive e-commerce website design',
+      es: 'Mockup conceptual de tienda online adaptable en tablet y smartphone',
     },
   },
   {
@@ -172,34 +193,42 @@ export const CONCEPT_PROJECTS: ConceptProject[] = [
     title: {
       pt: 'Landing page estratégica para campanhas e lançamentos',
       en: 'Strategic landing page for campaigns and launches',
+      es: 'Landing page estratégica para campañas y lanzamientos',
     },
     categoryLabel: {
       pt: 'Landing Pages',
       en: 'Landing Pages',
+      es: 'Landing Pages',
     },
     deviceLabel: {
       pt: 'Computador e celular',
       en: 'Desktop & mobile',
+      es: 'Ordenador y móvil',
     },
     summary: {
       pt: 'Conceito visual de página única dedicada à apresentação objetiva de uma oferta, com leitura rápida de benefícios e chamada principal evidente.',
       en: 'Single-page visual concept dedicated to presenting an offer clearly, with scannable benefits and an unmistakable primary call to action.',
+      es: 'Concepto visual de página única enfocado en presentar una oferta con claridad, lectura rápida de beneficios y llamada a la acción destacada.',
     },
     objective: {
       pt: 'Exemplificar uma estrutura pensada para visitantes vindos de anúncios ou indicações, eliminando distrações e facilitando a solicitação de contato.',
       en: 'Exemplify a layout built for campaign and referral visitors, removing distractions and streamlining contact inquiries.',
+      es: 'Ejemplificar una estructura pensada para visitas de anuncios o recomendaciones, eliminando distracciones y facilitando el contacto.',
     },
     solution: {
       pt: 'Blocos modulares de alto contraste em azul-marinho e branco, leitura confortável e pontos de conversão bem distribuídos ao longo da página.',
       en: 'High-contrast modular blocks in navy and white, comfortable reading flow, and balanced conversion points across the page.',
+      es: 'Bloques modulares de alto contraste, lectura cómoda y puntos de conversión equilibrados a lo largo de la página.',
     },
     services: {
       pt: ['Web design profissional', 'Organização de conteúdo', 'Otimização de velocidade'],
       en: ['Landing page design', 'Content structure', 'Speed optimization'],
+      es: ['Diseño de landing page', 'Estructura de contenido', 'Optimización de velocidad'],
     },
     imageAlt: {
       pt: 'Mockup conceitual em monitor exibindo landing page de web design profissional em azul-marinho',
       en: 'Concept monitor displaying a high-contrast navy landing page website design',
+      es: 'Mockup conceptual en monitor mostrando una landing page profesional',
     },
   },
   {
@@ -213,34 +242,42 @@ export const CONCEPT_PROJECTS: ConceptProject[] = [
     title: {
       pt: 'Sistema de identidade visual e papelaria executiva',
       en: 'Visual identity system and executive stationery',
+      es: 'Sistema de identidad visual y papelería ejecutiva',
     },
     categoryLabel: {
       pt: 'Identidade Visual',
       en: 'Visual Identity',
+      es: 'Identidad Visual',
     },
     deviceLabel: {
       pt: 'Aplicações físicas e digitais',
       en: 'Print & digital applications',
+      es: 'Aplicaciones impresas y digitales',
     },
     summary: {
       pt: 'Estudo visual explorando monograma geométrico, contraste entre azul-marinho, branco e preto e unidade estética em materiais institucionais.',
       en: 'Visual study exploring a geometric monogram, contrast across navy, white, and black, and cohesive aesthetics across institutional materials.',
+      es: 'Estudio visual que explora un monograma geométrico, contraste sobrio y unidad estética en materiales institucionales.',
     },
     objective: {
       pt: 'Apresentar o padrão de acabamento e coerência visual aplicado na construção de marcas que buscam seriedade e reconhecimento.',
       en: 'Present the finishing standards and visual coherence applied when crafting brands built for credibility and recognition.',
+      es: 'Presentar el nivel de acabado y coherencia visual aplicado en marcas que buscan seriedad y reconocimiento.',
     },
     solution: {
       pt: 'Definição de proporções do símbolo, tipografia contemporânea, aplicações em cartões, envelopes e embalagens e guia básico de uso.',
       en: 'Defined mark proportions, contemporary typography, applications on cards, envelopes, and packaging, plus a core usage guide.',
+      es: 'Proporciones definidas del símbolo, tipografía contemporánea, aplicaciones en tarjetas, sobres y empaques, junto con guía de uso.',
     },
     services: {
       pt: ['Identidade visual', 'Monograma e logotipo', 'Papelaria e diretrizes'],
       en: ['Visual identity', 'Monogram & logo', 'Stationery & guidelines'],
+      es: ['Identidad visual', 'Monograma y logotipo', 'Papelería y directrices'],
     },
     imageAlt: {
       pt: 'Mockup conceitual de identidade visual e papelaria executiva em azul-marinho, branco e preto fosco',
       en: 'Concept brand identity stationery flat-lay in navy, white, and matte black',
+      es: 'Mockup conceptual de identidad visual y papelería ejecutiva',
     },
   },
   {
@@ -254,34 +291,42 @@ export const CONCEPT_PROJECTS: ConceptProject[] = [
     title: {
       pt: 'Direção criativa e grade editorial para redes sociais',
       en: 'Creative direction and editorial grid for social media',
+      es: 'Dirección creativa y cuadrícula editorial para redes sociales',
     },
     categoryLabel: {
       pt: 'Redes Sociais',
       en: 'Social Media',
+      es: 'Redes Sociales',
     },
     deviceLabel: {
       pt: 'Smartphones',
       en: 'Smartphones',
+      es: 'Smartphones',
     },
     summary: {
       pt: 'Proposta conceitual de identidade aplicada ao feed, unindo tipografia limpa, fotografia coerente e ritmo visual equilibrado.',
       en: 'Concept identity proposal applied to social feeds, combining clean typography, cohesive photography, and balanced visual rhythm.',
+      es: 'Propuesta conceptual de identidad aplicada al feed, combinando tipografía limpia, fotografía coherente y ritmo visual equilibrado.',
     },
     objective: {
       pt: 'Demonstrar como o planejamento visual evita publicações improvisadas e reforça a imagem profissional da empresa desde a primeira visita.',
       en: 'Demonstrate how planned visual systems prevent inconsistent posting and strengthen brand perception from the first visit.',
+      es: 'Demostrar cómo la planificación visual evita publicaciones improvisadas y refuerza la imagen profesional desde la primera visita.',
     },
     solution: {
       pt: 'Grade modular em azul-marinho, branco e preto, templates reutilizáveis e consistência estética entre conteúdos informativos e comerciais.',
       en: 'Modular grid in navy, white, and black, reusable templates, and visual consistency across informative and commercial posts.',
+      es: 'Cuadrícula modular, plantillas reutilizables y consistencia estética entre contenidos informativos y comerciales.',
     },
     services: {
       pt: ['Artes para redes sociais', 'Direção criativa', 'Planejamento visual'],
       en: ['Social media graphics', 'Creative direction', 'Visual planning'],
+      es: ['Diseños para redes sociales', 'Dirección creativa', 'Planificación visual'],
     },
     imageAlt: {
       pt: 'Mockup conceitual de dois smartphones exibindo direção criativa em azul-marinho e preto para marcas',
       en: 'Concept mockup of two smartphones showing editorial navy and black social media grids',
+      es: 'Mockup conceptual de dos smartphones mostrando dirección creativa para marcas',
     },
   },
 ];
@@ -291,6 +336,8 @@ export const SITE_COPY = {
     metaTitle: 'UB Designer — Criação de Sites Profissionais e Web Design',
     metaDescription:
       'Criação de sites profissionais, desenvolvimento de sites para empresas, web design e SEO em Curitiba para clientes no Brasil e na Europa. Peça seu orçamento.',
+    skipToContent: 'Ir para o conteúdo principal',
+    brandHomeAria: 'UB Designer — Início',
     nav: {
       about: 'Sobre',
       services: 'Serviços',
@@ -299,19 +346,28 @@ export const SITE_COPY = {
       faq: 'FAQ',
       contact: 'Contato',
       cta: 'Solicitar orçamento',
+      ariaMain: 'Navegação principal',
+      ariaMobile: 'Menu móvel',
+      ariaOpenMenu: 'Abrir menu',
+      ariaCloseMenu: 'Fechar menu',
+      languageLabel: 'Idioma',
     },
     whatsappDefaultMsg:
       'Olá, UB Designer! Gostaria de solicitar um orçamento para fortalecer a presença digital da minha empresa.',
     hero: {
-      regionLine: 'Curitiba – Paraná – Brasil · Atendimento local e internacional (Brasil e Europa)',
+      regionLine: 'Curitiba – Brasil · Atendimento online no Brasil e na Europa',
+      selectLangAria: 'Selecionar idioma',
       headline: 'Sua marca merece uma presença digital extraordinária.',
       subheadline:
-        'Especialistas em criação de sites profissionais, desenvolvimento de sites para empresas e web design profissional em Curitiba, conectando negócios no Brasil e na Europa aos seus clientes.',
+        'Especialistas em criação de sites profissionais, desenvolvimento de lojas virtuais e soluções digitais para empresas no Brasil e na Europa.',
       primaryCta: 'Solicitar orçamento',
       secondaryCta: 'Conhecer nossos projetos',
       showcaseCaptionDesktop: 'Criação de sites profissionais para desktop',
       showcaseCaptionTablet: 'Lojas virtuais em tablets e celulares',
       showcaseCaptionMobile: 'Web design profissional em smartphones',
+      showcaseFallbackDesktop: 'Sites profissionais',
+      showcaseFallbackTablet: 'Lojas virtuais',
+      showcaseFallbackMobile: 'Experiência mobile',
       marquee: [
         'Criação de sites profissionais',
         'Desenvolvimento de sites',
@@ -368,7 +424,7 @@ export const SITE_COPY = {
           number: '06',
           title: 'Atendimento no Brasil e na Europa',
           description:
-            'Atuação online e acompanhamento remoto em português e inglês, respeitando diferentes fusos horários.',
+            'Atuação online e acompanhamento remoto em português, inglês e espanhol, respeitando diferentes fusos horários.',
         },
       ],
     },
@@ -386,7 +442,7 @@ export const SITE_COPY = {
           number: '01',
           title: 'Criação de sites profissionais',
           description:
-            'Desenvolvimento de sites e criação de sites para empresas com layout exclusivo, responsivo e estruturado para transmitir autoridade e gerar contatos.',
+            'Desenvolvimento de sites sob medida para empresas com layout exclusivo, responsivo e estruturado para transmitir autoridade e gerar contatos.',
           benefits: [
             'Visual exclusivo alinhado à sua marca',
             'Navegação fluida em computadores e celulares',
@@ -396,9 +452,9 @@ export const SITE_COPY = {
         },
         {
           number: '02',
-          title: 'Landing Pages',
+          title: 'Landing pages de alta conversão',
           description:
-            'Páginas focadas em apresentar uma oferta, serviço ou campanha com clareza visual e chamadas estratégicas para orçamento.',
+            'Páginas estratégicas focadas em apresentar sua oferta, serviço ou campanha com clareza visual e chamadas objetivas para orçamento e WhatsApp.',
           benefits: [
             'Hierarquia objetiva voltada à ação do visitante',
             'Carregamento leve e leitura escaneável',
@@ -408,9 +464,9 @@ export const SITE_COPY = {
         },
         {
           number: '03',
-          title: 'Lojas virtuais',
+          title: 'Desenvolvimento de lojas virtuais',
           description:
-            'E-commerces organizados, responsivos e intuitivos para valorizar seus produtos e tornar a jornada de compra simples.',
+            'E-commerces organizados, responsivos e intuitivos para valorizar seus produtos e tornar a jornada de compra simples no Brasil e na Europa.',
           benefits: [
             'Vitrine limpa com foco na experiência mobile',
             'Organização clara de categorias e produtos',
@@ -419,9 +475,9 @@ export const SITE_COPY = {
         },
         {
           number: '04',
-          title: 'Identidade visual',
+          title: 'Design e identidade digital',
           description:
-            'Desenvolvimento de logotipo, paleta cromática, tipografia e diretrizes para unificar a apresentação da sua marca.',
+            'Criação de logotipo, paleta cromática, tipografia e diretrizes visuais para unificar a presença da sua marca no ambiente digital e impresso.',
           benefits: [
             'Diferenciação visual em materiais digitais e impressos',
             'Consistência entre site, redes e apresentações',
@@ -452,23 +508,23 @@ export const SITE_COPY = {
         },
         {
           number: '07',
-          title: 'Manutenção de sites',
+          title: 'Otimização e modernização de sites',
           description:
-            'Atualizações técnicas, ajustes de conteúdo e acompanhamento preventivo para manter seu site funcionando corretamente.',
+            'Redesign visual, atualizações técnicas, ajustes de desempenho e manutenção preventiva para manter seu site moderno, rápido e seguro.',
           benefits: [
-            'Correções e atualizações com agilidade',
-            'Cuidado contínuo com compatibilidade em dispositivos',
+            'Melhoria de usabilidade, velocidade e leitura mobile',
+            'Correções e atualizações técnicas com agilidade',
             'Suporte conforme o escopo ou plano contratado',
           ],
         },
         {
           number: '08',
-          title: 'SEO e otimização',
+          title: 'Soluções digitais e SEO para empresas',
           description:
-            'Estrutura semântica, otimização de desempenho e boas práticas técnicas para apoiar a visibilidade orgânica nos buscadores.',
+            'Estrutura semântica, SEO técnico internacional (PT/EN/ES) e soluções digitais integradas para fortalecer a visibilidade orgânica da sua empresa.',
           benefits: [
             'Títulos, metadados e hierarquia H1/H2/H3 organizados',
-            'Imagens otimizadas e carregamento mais rápido',
+            'SEO multilíngue com hreflang e carregamento rápido',
             'Boas práticas técnicas alinhadas ao Google',
           ],
         },
@@ -492,6 +548,10 @@ export const SITE_COPY = {
       } as Record<ConceptCategoryKey, string>,
       viewDetails: 'Ver detalhes',
       liveButton: 'Visualizar projeto',
+      filterAria: 'Filtrar projetos por categoria',
+      bannerTitle: 'Gostou do padrão visual? Podemos criar um projeto exclusivo para sua marca.',
+      bannerBody:
+        'Atendimento próximo pelo WhatsApp com proposta transparente de escopo, prazos e investimento em reais (R$) ou euros (€).',
       modal: {
         objectiveTitle: 'Objetivo do projeto',
         solutionTitle: 'Solução desenvolvida',
@@ -542,7 +602,7 @@ export const SITE_COPY = {
           description: 'Oferecemos acompanhamento pós-entrega e manutenção de acordo com o serviço ou plano escolhido.',
         },
       ],
-      whyTitle: 'Por que escolher a UB Design?',
+      whyTitle: 'Por que escolher a UB Designer?',
       whySubtitle:
         'Cada decisão de design e tecnologia é orientada à clareza, à confiabilidade e ao bom funcionamento do seu site ou identidade.',
       whyItems: [
@@ -580,32 +640,34 @@ export const SITE_COPY = {
       eyebrow: 'Atendimento internacional',
       title: 'Atendimento online para clientes no Brasil e na Europa.',
       description:
-        'Conduzimos reuniões, aprovações e entregas remotamente em português e inglês. Assim, empresas brasileiras e europeias contam com a mesma organização, proximidade e padrão visual.',
+        'Conduzimos reuniões, aprovações e entregas remotamente em português, inglês e espanhol. Assim, empresas brasileiras e europeias contam com a mesma organização, proximidade e padrão visual.',
       points: [
-        'Comunicação completa em português e inglês',
-        'Acompanhamento remoto estruturado por etapas',
-        'Flexibilidade de agendamento entre Brasil e Europa',
+        'Comunicação completa em português, inglês e espanhol',
+        'Orçamentos transparentes em reais (R$) e euros (€)',
+        'Acompanhamento remoto estruturado entre Brasil e Europa',
       ],
-      cta: 'Converse com a UB Design',
+      cta: 'Converse com a UB Designer',
     },
     reviews: {
       eyebrow: 'Transparência em avaliações',
       title: 'Espaço reservado exclusivamente para depoimentos reais.',
       description:
-        'A UB Design não utiliza avaliações fictícias, notas inventadas ou promessas não confirmadas. Este espaço é dedicado aos relatos verdadeiros de clientes atendidos por nós.',
-      cardTitle: 'Já contratou a UB Design?',
+        'A UB Designer não utiliza avaliações fictícias, notas inventadas ou promessas não confirmadas. Este espaço é dedicado aos relatos verdadeiros de clientes atendidos por nós.',
+      cardTitle: 'Já contratou a UB Designer?',
       cardBody:
         'Sua avaliação verdadeira ajuda outras empresas a conhecerem nosso processo. Envie seu relato pelo WhatsApp ou e-mail.',
       whatsappCta: 'Enviar avaliação pelo WhatsApp',
       emailCta: 'Enviar por e-mail',
+      emailSubject: 'Avaliação de cliente — UB Designer',
       whatsappMsg:
-        'Olá, UB Design! Gostaria de compartilhar minha avaliação real sobre o projeto desenvolvido.',
+        'Olá, UB Designer! Gostaria de compartilhar minha avaliação real sobre o projeto desenvolvido.',
     },
     faq: {
       eyebrow: 'Perguntas frequentes',
       title: 'Respostas diretas sobre orçamento, prazos, domínio e suporte.',
       subtitle:
-        'Tudo o que você precisa saber antes de solicitar uma proposta com a UB Design.',
+        'Tudo o que você precisa saber antes de solicitar uma proposta com a UB Designer.',
+      contactLink: 'Ir para o formulário de orçamento',
       items: [
         {
           q: 'Como funciona o orçamento?',
@@ -636,8 +698,8 @@ export const SITE_COPY = {
           a: 'Sim. Todos os sites, landing pages e lojas virtuais são planejados de forma responsiva para oferecer leitura e navegação confortáveis em celulares, tablets e computadores.',
         },
         {
-          q: 'A UB Design atende clientes na Europa?',
-          a: 'Sim. Atendemos empresas no Brasil e na Europa de forma totalmente online, com acompanhamento remoto e comunicação em português e inglês.',
+          q: 'A UB Designer atende clientes na Europa?',
+          a: 'Sim. Atendemos empresas no Brasil e na Europa de forma totalmente online, com comunicação em português, inglês e espanhol e propostas em reais (R$) ou euros (€).',
         },
       ],
     },
@@ -651,7 +713,8 @@ export const SITE_COPY = {
       instagramLabel: 'Instagram',
       instagramStatus: 'Em atualização',
       locationLabel: 'Base',
-      internationalNote: 'Atendimento online para o Brasil e a Europa',
+      internationalNote: 'Atendimento online em R$ e € para Brasil e Europa',
+      directWhatsAppCta: 'Prefere agilidade? Chame no WhatsApp',
       form: {
         nameLabel: 'Nome',
         namePlaceholder: 'Seu nome completo',
@@ -673,14 +736,25 @@ export const SITE_COPY = {
           'Outro país',
         ],
         serviceLabel: 'Serviço desejado',
+        currencyLabel: 'Moeda da proposta',
+        currencyAria: 'Selecionar moeda do orçamento',
         budgetLabel: 'Orçamento estimado',
-        budgetOptions: [
-          'A definir na proposta',
-          'Até R$ 2.500 / € 450',
-          'R$ 2.500 a R$ 5.000 / € 450 – € 900',
-          'R$ 5.000 a R$ 10.000 / € 900 – € 1.800',
-          'Acima de R$ 10.000 / € 1.800+',
-        ],
+        budgetOptionsByCurrency: {
+          BRL: [
+            'A definir na proposta',
+            'Até R$ 2.500',
+            'R$ 2.500 a R$ 5.000',
+            'R$ 5.000 a R$ 10.000',
+            'Acima de R$ 10.000',
+          ],
+          EUR: [
+            'A definir na proposta',
+            'Até € 450',
+            '€ 450 a € 900',
+            '€ 900 a € 1.800',
+            'Acima de € 1.800',
+          ],
+        },
         messageLabel: 'Descrição do projeto',
         messagePlaceholder:
           'Descreva seu objetivo, principais necessidades e prazo desejado.',
@@ -688,10 +762,21 @@ export const SITE_COPY = {
         submit: 'Solicitar orçamento',
         successTitle: 'Solicitação pronta para envio',
         successBody:
-          'Obrigado, {name}. Organizamos todas as informações do seu pedido. Escolha abaixo como prefere enviar para a UB Design.',
+          'Obrigado, {name}. Organizamos todas as informações do seu pedido. Escolha abaixo como prefere enviar para a UB Designer.',
         sendWhatsApp: 'Enviar pelo WhatsApp',
         sendEmail: 'Enviar por e-mail',
         reset: 'Preencher novo orçamento',
+        summaryLabels: {
+          greeting: 'Olá, UB Designer! Meu nome é {name}.',
+          company: 'Empresa',
+          country: 'País',
+          contact: 'Contato',
+          service: 'Serviço desejado',
+          currency: 'Moeda',
+          budget: 'Orçamento estimado',
+          message: 'Descrição do projeto',
+          subject: 'Orçamento',
+        },
       },
     },
     footer: {
@@ -707,12 +792,12 @@ export const SITE_COPY = {
       rights: 'Todos os direitos reservados.',
       region: 'Curitiba – Paraná – Brasil',
     },
-    floatingWhatsAppAria: 'Converse com a UB Design no WhatsApp',
+    floatingWhatsAppAria: 'Converse com a UB Designer no WhatsApp',
     floatingWhatsAppLabel: 'WhatsApp',
     legal: {
       privacy: {
         title: 'Política de Privacidade',
-        updated: 'Última atualização: 2026',
+        updated: 'Última atualização: 2027',
         sections: [
           {
             heading: '1. Coleta de informações',
@@ -720,11 +805,11 @@ export const SITE_COPY = {
           },
           {
             heading: '2. Uso das informações',
-            body: 'As informações compartilhadas no atendimento são utilizadas exclusivamente para responder solicitações, elaborar propostas e conduzir serviços contratados com a UB Design.',
+            body: 'As informações compartilhadas no atendimento são utilizadas exclusivamente para responder solicitações, elaborar propostas e conduzir serviços contratados com a UB Designer.',
           },
           {
             heading: '3. Preferência de idioma e análise opcional',
-            body: 'O navegador pode salvar localmente sua preferência de idioma (português ou inglês). Caso ferramentas de análise como Google Analytics sejam ativadas no domínio final, apenas dados agregados e anonimizados de navegação serão considerados, respeitando preferências de privacidade do navegador.',
+            body: 'O navegador pode salvar localmente sua preferência de idioma (português, inglês ou espanhol). Caso ferramentas de análise como Google Analytics sejam ativadas no domínio final, apenas dados agregados e anonimizados de navegação serão considerados, respeitando preferências de privacidade do navegador.',
           },
           {
             heading: '4. Contato',
@@ -734,11 +819,11 @@ export const SITE_COPY = {
       },
       terms: {
         title: 'Termos de Uso',
-        updated: 'Última atualização: 2026',
+        updated: 'Última atualização: 2027',
         sections: [
           {
             heading: '1. Finalidade',
-            body: 'Este site apresenta informações institucionais, serviços, processo de trabalho e demonstrações conceituais da UB Design para facilitar o contato e pedidos de orçamento.',
+            body: 'Este site apresenta informações institucionais, serviços, processo de trabalho e demonstrações conceituais da UB Designer para facilitar o contato e pedidos de orçamento.',
           },
           {
             heading: '2. Projetos reais e conceitos',
@@ -750,7 +835,7 @@ export const SITE_COPY = {
           },
           {
             heading: '4. Propriedade intelectual',
-            body: 'A marca UB Design, textos, monograma e layouts originais pertencem à UB Design e não devem ser reproduzidos sem autorização prévia.',
+            body: 'A marca UB Designer, textos, monograma e layouts originais pertencem à UB Designer e não devem ser reproduzidos sem autorização prévia.',
           },
         ],
       },
@@ -761,6 +846,8 @@ export const SITE_COPY = {
     metaTitle: 'UB Designer — Professional Website Design & Development',
     metaDescription:
       'Professional website design and website development from Curitiba for businesses in Brazil and Europe. Custom sites, e-commerce, and SEO. Request a quote.',
+    skipToContent: 'Skip to main content',
+    brandHomeAria: 'UB Designer — Home',
     nav: {
       about: 'About',
       services: 'Services',
@@ -769,19 +856,28 @@ export const SITE_COPY = {
       faq: 'FAQ',
       contact: 'Contact',
       cta: 'Request a quote',
+      ariaMain: 'Primary navigation',
+      ariaMobile: 'Mobile menu',
+      ariaOpenMenu: 'Open menu',
+      ariaCloseMenu: 'Close menu',
+      languageLabel: 'Language',
     },
     whatsappDefaultMsg:
       'Hello UB Designer! I would like to request a quote to strengthen my company’s digital presence.',
     hero: {
-      regionLine: 'Curitiba – Paraná – Brazil · Local & International (Brazil & Europe)',
+      regionLine: 'Curitiba – Brazil · Online service for Brazil & Europe',
+      selectLangAria: 'Select language',
       headline: 'Your brand deserves an extraordinary digital presence.',
       subheadline:
-        'We specialize in professional website design and custom website development, creating strategic digital experiences that elevate brands and connect companies in Brazil and Europe with their customers.',
+        'We specialize in professional website design, e-commerce development, and digital solutions for companies across Brazil and Europe.',
       primaryCta: 'Request a quote',
       secondaryCta: 'Explore our projects',
       showcaseCaptionDesktop: 'Website development on desktop',
       showcaseCaptionTablet: 'Online stores on tablets & mobile',
       showcaseCaptionMobile: 'Website design on smartphones',
+      showcaseFallbackDesktop: 'Professional websites',
+      showcaseFallbackTablet: 'Online stores',
+      showcaseFallbackMobile: 'Mobile experience',
       marquee: [
         'Website design',
         'Website development',
@@ -838,7 +934,7 @@ export const SITE_COPY = {
           number: '06',
           title: 'Serving Brazil & Europe',
           description:
-            'Online service and remote follow-up in English and Portuguese, accommodating international time zones.',
+            'Online service and remote follow-up in Portuguese, English, and Spanish, accommodating international time zones.',
         },
       ],
     },
@@ -854,9 +950,9 @@ export const SITE_COPY = {
       items: [
         {
           number: '01',
-          title: 'Professional website design & development',
+          title: 'Professional website creation',
           description:
-            'Custom website design and website development structured to present your company with authority, load fast, and encourage inquiries.',
+            'Custom website design and development structured to present your company with authority, load fast, and encourage qualified inquiries.',
           benefits: [
             'Custom visual direction aligned with your brand',
             'Smooth navigation across desktop and mobile',
@@ -866,9 +962,9 @@ export const SITE_COPY = {
         },
         {
           number: '02',
-          title: 'Landing Pages',
+          title: 'High-conversion landing pages',
           description:
-            'Focused pages crafted to present an offer, service, or campaign with visual clarity and direct calls to action.',
+            'Focused pages crafted to present your offer, service, or campaign with visual clarity and direct calls to action via form and WhatsApp.',
           benefits: [
             'Objective hierarchy guiding visitor action',
             'Lightweight loading and scannable reading',
@@ -878,9 +974,9 @@ export const SITE_COPY = {
         },
         {
           number: '03',
-          title: 'Online stores',
+          title: 'E-commerce development',
           description:
-            'Organized, responsive, and intuitive e-commerce stores designed to showcase products and simplify shopping.',
+            'Organized, responsive, and intuitive online stores designed to showcase products and simplify shopping for Brazil and Europe.',
           benefits: [
             'Clean storefront focused on mobile usability',
             'Clear product and category organization',
@@ -889,9 +985,9 @@ export const SITE_COPY = {
         },
         {
           number: '04',
-          title: 'Visual identity',
+          title: 'Digital design & brand identity',
           description:
-            'Logo, color palette, typography, and brand guidelines to unify how your company appears everywhere.',
+            'Logo, color palette, typography, and brand guidelines to unify how your company appears across web, social, and print.',
           benefits: [
             'Distinctive look across digital and print assets',
             'Consistency across website, social, and decks',
@@ -922,24 +1018,24 @@ export const SITE_COPY = {
         },
         {
           number: '07',
-          title: 'Website maintenance',
+          title: 'Website optimization & modernization',
           description:
-            'Technical updates, content adjustments, and preventive care to keep your website running reliably.',
+            'Visual redesign, technical updates, speed tuning, and preventive care to keep your existing website modern, fast, and reliable.',
           benefits: [
-            'Timely content updates and fixes',
-            'Ongoing compatibility checks across devices',
+            'Stronger usability, speed, and mobile legibility',
+            'Timely content updates and technical fixes',
             'Support aligned with your contracted scope or plan',
           ],
         },
         {
           number: '08',
-          title: 'SEO & optimization',
+          title: 'Digital solutions & SEO for business',
           description:
-            'Semantic structure, performance tuning, and technical best practices to support organic search visibility.',
+            'Semantic structure, international technical SEO (PT/EN/ES), and integrated digital foundations to grow organic search visibility.',
           benefits: [
             'Structured titles, metadata, and H1/H2/H3 hierarchy',
-            'Optimized images and faster page loads',
-            'Technical foundations aligned with search engines',
+            'Multilingual hreflang setup and faster page loads',
+            'Technical foundations aligned with Google',
           ],
         },
       ],
@@ -962,6 +1058,10 @@ export const SITE_COPY = {
       } as Record<ConceptCategoryKey, string>,
       viewDetails: 'View details',
       liveButton: 'View live project',
+      filterAria: 'Filter projects by category',
+      bannerTitle: 'Like this visual standard? We can craft a custom project for your brand.',
+      bannerBody:
+        'Direct WhatsApp consultation with a transparent proposal on scope, timelines, and investment in Euros (€) or Brazilian Reais (R$).',
       modal: {
         objectiveTitle: 'Project objective',
         solutionTitle: 'Solution developed',
@@ -1012,7 +1112,7 @@ export const SITE_COPY = {
           description: 'Post-delivery guidance and maintenance provided according to the contracted service or plan.',
         },
       ],
-      whyTitle: 'Why choose UB Design?',
+      whyTitle: 'Why choose UB Designer?',
       whySubtitle:
         'Every design and engineering decision prioritizes clarity, reliability, and smooth performance across devices.',
       whyItems: [
@@ -1050,32 +1150,34 @@ export const SITE_COPY = {
       eyebrow: 'International service',
       title: 'Online collaboration for clients in Brazil and Europe.',
       description:
-        'Meetings, reviews, and deliveries are conducted remotely in English and Portuguese—giving Brazilian and European companies the same organization, closeness, and visual standard.',
+        'Meetings, reviews, and deliveries are conducted remotely in Portuguese, English, and Spanish—giving Brazilian and European companies the same organization, closeness, and visual standard.',
       points: [
-        'Full communication in English and Portuguese',
-        'Structured remote tracking across milestones',
-        'Flexible scheduling between Brazil and Europe',
+        'Full communication in Portuguese, English, and Spanish',
+        'Transparent proposals in Euros (€) and Brazilian Reais (R$)',
+        'Structured remote tracking across Brazil and Europe',
       ],
-      cta: 'Chat with UB Design',
+      cta: 'Chat with UB Designer',
     },
     reviews: {
       eyebrow: 'Review transparency',
       title: 'Reserved exclusively for genuine client feedback.',
       description:
-        'UB Design does not use fictional reviews, invented ratings, or unverified claims. This space is dedicated strictly to real feedback from clients we have worked with.',
-      cardTitle: 'Worked with UB Design?',
+        'UB Designer does not use fictional reviews, invented ratings, or unverified claims. This space is dedicated strictly to real feedback from clients we have worked with.',
+      cardTitle: 'Worked with UB Designer?',
       cardBody:
         'Your genuine review helps other businesses understand how we work. Share your feedback via WhatsApp or email.',
       whatsappCta: 'Send review via WhatsApp',
       emailCta: 'Send via email',
+      emailSubject: 'Client review — UB Designer',
       whatsappMsg:
-        'Hello UB Design! I would like to share a genuine review about the project we worked on.',
+        'Hello UB Designer! I would like to share a genuine review about the project we worked on.',
     },
     faq: {
       eyebrow: 'Frequently asked questions',
       title: 'Direct answers on quotes, timelines, domain, and support.',
       subtitle:
-        'Everything you need to know before requesting a proposal from UB Design.',
+        'Everything you need to know before requesting a proposal from UB Designer.',
+      contactLink: 'Go to quote request form',
       items: [
         {
           q: 'How does the quote process work?',
@@ -1106,8 +1208,8 @@ export const SITE_COPY = {
           a: 'Yes. Every website, landing page, and online store is crafted responsively for comfortable reading and navigation on phones, tablets, and desktops.',
         },
         {
-          q: 'Does UB Design serve clients in Europe?',
-          a: 'Yes. We serve businesses in Brazil and Europe completely online, with remote tracking and communication in both English and Portuguese.',
+          q: 'Does UB Designer serve clients in Europe?',
+          a: 'Yes. We serve businesses in Brazil and Europe completely online, with communication in Portuguese, English, and Spanish and proposals in Euros (€) or Brazilian Reais (R$).',
         },
       ],
     },
@@ -1121,7 +1223,8 @@ export const SITE_COPY = {
       instagramLabel: 'Instagram',
       instagramStatus: 'Coming soon',
       locationLabel: 'Location',
-      internationalNote: 'Online service for Brazil and Europe',
+      internationalNote: 'Online service in EUR (€) and BRL (R$) for Brazil & Europe',
+      directWhatsAppCta: 'Prefer a quick chat? Message us on WhatsApp',
       form: {
         nameLabel: 'Name',
         namePlaceholder: 'Your full name',
@@ -1143,14 +1246,25 @@ export const SITE_COPY = {
           'Other country',
         ],
         serviceLabel: 'Service needed',
+        currencyLabel: 'Proposal currency',
+        currencyAria: 'Select quote currency',
         budgetLabel: 'Estimated budget',
-        budgetOptions: [
-          'To be defined in proposal',
-          'Up to € 450 / R$ 2,500',
-          '€ 450 – € 900 / R$ 2,500 – 5,000',
-          '€ 900 – € 1,800 / R$ 5,000 – 10,000',
-          'Above € 1,800 / R$ 10,000+',
-        ],
+        budgetOptionsByCurrency: {
+          BRL: [
+            'To be defined in proposal',
+            'Up to R$ 2,500',
+            'R$ 2,500 – R$ 5,000',
+            'R$ 5,000 – R$ 10,000',
+            'Above R$ 10,000',
+          ],
+          EUR: [
+            'To be defined in proposal',
+            'Up to € 450',
+            '€ 450 – € 900',
+            '€ 900 – € 1,800',
+            'Above € 1,800',
+          ],
+        },
         messageLabel: 'Project description',
         messagePlaceholder:
           'Describe your goals, key needs, and desired timeline.',
@@ -1158,10 +1272,21 @@ export const SITE_COPY = {
         submit: 'Request a quote',
         successTitle: 'Quote request ready to send',
         successBody:
-          'Thank you, {name}. All your request details are organized. Choose below how you prefer to send them to UB Design.',
+          'Thank you, {name}. All your request details are organized. Choose below how you prefer to send them to UB Designer.',
         sendWhatsApp: 'Send via WhatsApp',
         sendEmail: 'Send via email',
         reset: 'Start another quote request',
+        summaryLabels: {
+          greeting: 'Hello UB Designer! My name is {name}.',
+          company: 'Company',
+          country: 'Country',
+          contact: 'Contact',
+          service: 'Service needed',
+          currency: 'Currency',
+          budget: 'Estimated budget',
+          message: 'Project description',
+          subject: 'Quote request',
+        },
       },
     },
     footer: {
@@ -1177,12 +1302,12 @@ export const SITE_COPY = {
       rights: 'All rights reserved.',
       region: 'Curitiba – Paraná – Brazil',
     },
-    floatingWhatsAppAria: 'Chat with UB Design on WhatsApp',
+    floatingWhatsAppAria: 'Chat with UB Designer on WhatsApp',
     floatingWhatsAppLabel: 'WhatsApp',
     legal: {
       privacy: {
         title: 'Privacy Policy',
-        updated: 'Last updated: 2026',
+        updated: 'Last updated: 2027',
         sections: [
           {
             heading: '1. Information collection',
@@ -1194,7 +1319,7 @@ export const SITE_COPY = {
           },
           {
             heading: '3. Language preference & optional analytics',
-            body: 'Your browser may store your chosen language preference (Portuguese or English) locally. If analytics tools such as Google Analytics are enabled on the final domain, only aggregated, anonymized usage metrics are recorded while respecting browser privacy settings.',
+            body: 'Your browser may store your chosen language preference (Portuguese, English, or Spanish) locally. If analytics tools such as Google Analytics are enabled on the final domain, only aggregated, anonymized usage metrics are recorded while respecting browser privacy settings.',
           },
           {
             heading: '4. Contact',
@@ -1204,11 +1329,11 @@ export const SITE_COPY = {
       },
       terms: {
         title: 'Terms of Use',
-        updated: 'Last updated: 2026',
+        updated: 'Last updated: 2027',
         sections: [
           {
             heading: '1. Purpose',
-            body: 'This website presents UB Design’s institutional overview, services, workflow, and concept demonstrations to facilitate inquiries and quote requests.',
+            body: 'This website presents UB Designer’s institutional overview, services, workflow, and concept demonstrations to facilitate inquiries and quote requests.',
           },
           {
             heading: '2. Real projects & concepts',
@@ -1220,11 +1345,521 @@ export const SITE_COPY = {
           },
           {
             heading: '4. Intellectual property',
-            body: 'The UB Design brand, copy, monogram, and original layouts belong to UB Design and may not be reproduced without prior permission.',
+            body: 'The UB Designer brand, copy, monogram, and original layouts belong to UB Designer and may not be reproduced without prior permission.',
           },
         ],
       },
       close: 'Close',
+    },
+  },
+  es: {
+    metaTitle: 'UB Designer — Diseño Web Profesional y Desarrollo de Sitios',
+    metaDescription:
+      'Diseño web profesional, creación de sitios web para empresas, tiendas online y SEO desde Curitiba para clientes en Brasil y Europa. Solicita presupuesto.',
+    skipToContent: 'Ir al contenido principal',
+    brandHomeAria: 'UB Designer — Inicio',
+    nav: {
+      about: 'Nosotros',
+      services: 'Servicios',
+      portfolio: 'Portafolio',
+      process: 'Proceso',
+      faq: 'FAQ',
+      contact: 'Contacto',
+      cta: 'Solicitar presupuesto',
+      ariaMain: 'Navegación principal',
+      ariaMobile: 'Menú móvil',
+      ariaOpenMenu: 'Abrir menú',
+      ariaCloseMenu: 'Cerrar menú',
+      languageLabel: 'Idioma',
+    },
+    whatsappDefaultMsg:
+      '¡Hola, UB Designer! Me gustaría solicitar un presupuesto para fortalecer la presencia digital de mi empresa.',
+    hero: {
+      regionLine: 'Curitiba – Brasil · Atención online para Brasil y Europa',
+      selectLangAria: 'Seleccionar idioma',
+      headline: 'Tu marca merece una presencia digital extraordinaria.',
+      subheadline:
+        'Especialistas en diseño web profesional, desarrollo de tiendas online y soluciones digitales para empresas en Brasil y Europa.',
+      primaryCta: 'Solicitar presupuesto',
+      secondaryCta: 'Ver nuestros proyectos',
+      showcaseCaptionDesktop: 'Desarrollo de sitios web en ordenador',
+      showcaseCaptionTablet: 'Tiendas online en tablet y móvil',
+      showcaseCaptionMobile: 'Diseño web profesional en smartphones',
+      showcaseFallbackDesktop: 'Sitios profesionales',
+      showcaseFallbackTablet: 'Tiendas online',
+      showcaseFallbackMobile: 'Experiencia móvil',
+      marquee: [
+        'Diseño web profesional',
+        'Desarrollo de sitios web',
+        'Webs para empresas',
+        'Landing Pages',
+        'Tiendas online',
+        'Identidad visual',
+        'Mantenimiento web',
+        'SEO y optimización',
+      ],
+    },
+    about: {
+      eyebrow: 'Sobre UB Designer',
+      title: 'Soluciones digitales estratégicas construidas con rigor y atención al detalle.',
+      p1: 'UB Designer es una agencia de diseño digital con sede en Curitiba, Brasil, especializada en diseño web profesional y desarrollo de sitios web. Creamos soluciones a medida para empresas, emprendedores y marcas que buscan mayor credibilidad y visibilidad online sostenible.',
+      p2: 'Combinamos creatividad, tecnología y estrategia para atender empresas en Curitiba así como clientes remotos en todo Brasil y Europa. Nuestro compromiso es transformar cada idea en un sitio web único, rápido y visualmente distintivo.',
+      audienceTitle: 'Con quién trabajamos',
+      audienceBody:
+        'Pequeñas, medianas y grandes empresas, emprendedores, profesionales independientes, comercios, proveedores de servicios y marcas que desean fortalecer su presencia digital en Brasil y Europa.',
+      cta: 'Solicitar presupuesto',
+      highlightsTitle: 'Nuestro compromiso en cada entrega',
+      highlights: [
+        {
+          number: '01',
+          title: 'Soluciones digitales a medida',
+          description:
+            'Cada proyecto se estructura desde cero según la identidad, los objetivos y el público de tu negocio.',
+        },
+        {
+          number: '02',
+          title: 'Atención al detalle',
+          description:
+            'Cuidado con la alineación, tipografía, contraste accesible y lectura cómoda en todas las pantallas.',
+        },
+        {
+          number: '03',
+          title: 'Planificación estratégica',
+          description:
+            'Definimos arquitectura de contenido, etapas y prioridades antes de iniciar la creación visual y técnica.',
+        },
+        {
+          number: '04',
+          title: 'Diseño profesional',
+          description:
+            'Estética moderna, limpia y atemporal pensada para proyectar solidez y elevar el valor de tu marca.',
+        },
+        {
+          number: '05',
+          title: 'Compromiso con cada proyecto',
+          description:
+            'Acompañamiento dedicado desde la primera conversación hasta la entrega final y orientación de uso.',
+        },
+        {
+          number: '06',
+          title: 'Atención en Brasil y Europa',
+          description:
+            'Servicio online y seguimiento remoto en portugués, inglés y español, respetando diferentes husos horarios.',
+        },
+      ],
+    },
+    services: {
+      eyebrow: 'Servicios',
+      title: 'Áreas integradas para posicionar y fortalecer tu marca.',
+      subtitle:
+        'Conoce nuestras soluciones en diseño y desarrollo. Cada proyecto recibe una propuesta clara y adaptada a la realidad de tu negocio.',
+      benefitsLabel: 'Beneficios principales',
+      quoteAction: 'Solicitar presupuesto',
+      bottomPrompt: '¿Necesitas combinar varios servicios o solicitar un alcance personalizado?',
+      bottomCta: 'Hablar con un especialista',
+      items: [
+        {
+          number: '01',
+          title: 'Creación de sitios web profesionales',
+          description:
+            'Desarrollo de sitios web para empresas con diseño exclusivo, adaptable y estructurado para transmitir autoridad y generar contactos.',
+          benefits: [
+            'Diseño exclusivo alineado con tu marca',
+            'Navegación fluida en ordenador y móvil',
+            'Estructura preparada para indexación en Google',
+          ],
+          featured: true,
+        },
+        {
+          number: '02',
+          title: 'Landing pages de alta conversión',
+          description:
+            'Páginas estratégicas enfocadas en presentar tu oferta, servicio o campaña con claridad visual y llamadas directas a presupuesto y WhatsApp.',
+          benefits: [
+            'Jerarquía objetiva orientada a la acción del visitante',
+            'Carga ligera y lectura ágil',
+            'Integración directa con WhatsApp y formulario',
+          ],
+          featured: true,
+        },
+        {
+          number: '03',
+          title: 'Desarrollo de tiendas online',
+          description:
+            'E-commerces organizados, adaptables e intuitivos para destacar tus productos y simplificar el proceso de compra en Brasil y Europa.',
+          benefits: [
+            'Escaparate limpio enfocado en la experiencia móvil',
+            'Organización clara de categorías y productos',
+            'Entorno visual que refuerza la confianza al comprar',
+          ],
+        },
+        {
+          number: '04',
+          title: 'Diseño e identidad digital',
+          description:
+            'Desarrollo de logotipo, paleta cromática, tipografía y directrices visuales para unificar la presentación de tu marca en web y medios digitales.',
+          benefits: [
+            'Diferenciación visual en materiales digitales e impresos',
+            'Consistencia entre web, redes y presentaciones',
+            'Archivos organizados y guía de aplicación',
+          ],
+        },
+        {
+          number: '05',
+          title: 'Diseños para redes sociales',
+          description:
+            'Piezas profesionales para feed, historias y campañas, creadas con coherencia estética y comunicación clara.',
+          benefits: [
+            'Estándar visual profesional en cada publicación',
+            'Plantillas pensadas para lectura en móvil',
+            'Mayor coherencia en la percepción de tu marca',
+          ],
+        },
+        {
+          number: '06',
+          title: 'Gestión de redes sociales',
+          description:
+            'Planificación editorial, organización de calendario y consistencia en el mensaje para mantener tu marca presente con propósito.',
+          benefits: [
+            'Calendario estructurado de publicaciones',
+            'Alineación entre contenido visual y posicionamiento',
+            'Seguimiento regular según el plan contratado',
+          ],
+        },
+        {
+          number: '07',
+          title: 'Optimización y modernización web',
+          description:
+            'Rediseño visual, actualizaciones técnicas, ajustes de velocidad y cuidado preventivo para mantener tu sitio moderno, rápido y confiable.',
+          benefits: [
+            'Mejora de usabilidad, velocidad y lectura móvil',
+            'Correcciones y actualizaciones técnicas con agilidad',
+            'Soporte según el alcance o plan contratado',
+          ],
+        },
+        {
+          number: '08',
+          title: 'Soluciones digitales y SEO para empresas',
+          description:
+            'Estructura semántica, SEO técnico internacional (PT/EN/ES) y soluciones digitales integradas para fortalecer tu visibilidad orgánica en buscadores.',
+          benefits: [
+            'Títulos, metadatos y jerarquía H1/H2/H3 organizados',
+            'SEO multilingüe con hreflang y carga rápida',
+            'Bases técnicas alineadas con Google',
+          ],
+        },
+      ],
+    },
+    portfolio: {
+      eyebrow: 'Portafolio',
+      title: 'Presentación visual en ordenadores, tablets y móviles.',
+      subtitle:
+        'Para mantener total transparencia, identificamos claramente qué es una demostración conceptual. Los estudios siguientes ilustran nuestro estándar de diseño, arquitectura y ejecución, sin representar clientes reales.',
+      typeLabels: {
+        concept: 'Concepto visual',
+        real: 'Proyecto real',
+      },
+      categories: {
+        all: 'Todos',
+        websites: 'Webs y Landing Pages',
+        ecommerce: 'Tiendas Online',
+        branding: 'Identidad Visual',
+        social: 'Redes Sociales',
+      } as Record<ConceptCategoryKey, string>,
+      viewDetails: 'Ver detalles',
+      liveButton: 'Ver proyecto en vivo',
+      filterAria: 'Filtrar proyectos por categoría',
+      bannerTitle: '¿Te gustó este estándar visual? Podemos crear un proyecto exclusivo para tu marca.',
+      bannerBody:
+        'Atención cercana por WhatsApp con propuesta transparente de alcance, plazos e inversión en euros (€) o reales (R$).',
+      modal: {
+        objectiveTitle: 'Objetivo del proyecto',
+        solutionTitle: 'Solución desarrollada',
+        servicesTitle: 'Servicios incluidos',
+        cta: 'Solicitar un presupuesto similar',
+        closeAria: 'Cerrar detalles del proyecto',
+      },
+    },
+    process: {
+      eyebrow: 'Proceso de trabajo',
+      title: 'Etapas claras desde el primer contacto hasta la entrega.',
+      subtitle:
+        'Conducimos cada proyecto de forma organizada y transparente para que sepas exactamente qué ocurre en cada fase.',
+      steps: [
+        {
+          number: '01',
+          title: 'Primer contacto',
+          description: 'Conversamos por WhatsApp, correo o formulario para conocer tu empresa y tu necesidad inicial.',
+        },
+        {
+          number: '02',
+          title: 'Comprensión de necesidades',
+          description: 'Definimos objetivos, público objetivo, referencias visuales y funcionalidades esenciales.',
+        },
+        {
+          number: '03',
+          title: 'Planificación y presupuesto',
+          description: 'Enviamos propuesta formal detallando alcance, plazo, inversión, pagos y revisiones.',
+        },
+        {
+          number: '04',
+          title: 'Diseño y desarrollo',
+          description: 'Creamos la interfaz visual y construimos la solución adaptable para móviles, tablets y ordenadores.',
+        },
+        {
+          number: '05',
+          title: 'Presentación y revisiones',
+          description: 'Compartimos la vista previa para evaluación y aplicamos los ajustes acordados en el alcance aprobado.',
+        },
+        {
+          number: '06',
+          title: 'Aprobación y entrega',
+          description: 'Tras la validación final, publicamos el sitio o entregamos todos los archivos organizados y listos para usar.',
+        },
+        {
+          number: '07',
+          title: 'Soporte según lo contratado',
+          description: 'Ofrecemos acompañamiento post-entrega y mantenimiento de acuerdo con el servicio o plan elegido.',
+        },
+      ],
+      whyTitle: '¿Por qué elegir UB Designer?',
+      whySubtitle:
+        'Cada decisión de diseño y tecnología prioriza la claridad, la confiabilidad y el buen rendimiento en todos los dispositivos.',
+      whyItems: [
+        {
+          title: 'Atención personalizada',
+          description: 'Contacto directo para comprender la realidad de tu empresa y resolver dudas con cercanía.',
+        },
+        {
+          title: 'Soluciones creadas para cada negocio',
+          description: 'Alcance y diseño pensados a medida para los objetivos y el público de tu marca.',
+        },
+        {
+          title: 'Diseño moderno y estratégico',
+          description: 'Composición equilibrada, tipografía precisa y jerarquía orientada a la credibilidad y la acción.',
+        },
+        {
+          title: 'Experiencia optimizada para móviles',
+          description: 'Proyectos probados y ajustados para una lectura y navegación cómodas en teléfonos y tablets.',
+        },
+        {
+          title: 'Comunicación transparente',
+          description: 'Claridad sobre alcance, dominio, hosting, revisiones, pagos y plazos, sin promesas irreales.',
+        },
+        {
+          title: 'Compromiso con los plazos acordados',
+          description: 'Cronograma planificado en conjunto y seguimiento constante en cada etapa.',
+        },
+        {
+          title: 'Soporte post-entrega según contrato',
+          description: 'Tranquilidad de contar con apoyo técnico o planes de mantenimiento tras el lanzamiento.',
+        },
+      ],
+    },
+    international: {
+      eyebrow: 'Atención internacional',
+      title: 'Atención online para clientes en Brasil y Europa.',
+      description:
+        'Realizamos reuniones, revisiones y entregas de forma remota en portugués, inglés y español. Así, empresas brasileñas y europeas cuentan con la misma organización, cercanía y estándar visual.',
+      points: [
+        'Comunicación completa en portugués, inglés y español',
+        'Propuestas transparentes en euros (€) y reales (R$)',
+        'Seguimiento remoto estructurado entre Brasil y Europa',
+      ],
+      cta: 'Hablar con UB Designer',
+    },
+    reviews: {
+      eyebrow: 'Transparencia en reseñas',
+      title: 'Espacio reservado exclusivamente para testimonios reales.',
+      description:
+        'UB Designer no utiliza reseñas ficticias, calificaciones inventadas ni promesas sin confirmar. Este espacio está dedicado estrictamente a opiniones verdaderas de clientes atendidos por nosotros.',
+      cardTitle: '¿Ya trabajaste con UB Designer?',
+      cardBody:
+        'Tu opinión real ayuda a otras empresas a conocer nuestro proceso. Envía tu testimonio por WhatsApp o correo.',
+      whatsappCta: 'Enviar reseña por WhatsApp',
+      emailCta: 'Enviar por correo',
+      emailSubject: 'Reseña de cliente — UB Designer',
+      whatsappMsg:
+        '¡Hola, UB Designer! Me gustaría compartir mi opinión real sobre el proyecto desarrollado.',
+    },
+    faq: {
+      eyebrow: 'Preguntas frecuentes',
+      title: 'Respuestas claras sobre presupuestos, plazos, dominio y soporte.',
+      subtitle:
+        'Todo lo que necesitas saber antes de solicitar una propuesta con UB Designer.',
+      contactLink: 'Ir al formulario de presupuesto',
+      items: [
+        {
+          q: '¿Cómo funciona el presupuesto?',
+          a: 'Nos cuentas tu objetivo mediante el formulario, WhatsApp o correo. Analizamos las necesidades del proyecto y enviamos una propuesta formal detallando alcance, entregables, plazo e inversión.',
+        },
+        {
+          q: '¿Cómo funciona el pago?',
+          a: 'Las formas de pago y los hitos se acuerdan de forma transparente en la propuesta comercial antes de iniciar el trabajo, sin costes ocultos.',
+        },
+        {
+          q: '¿Cuáles son los plazos de desarrollo?',
+          a: 'El plazo depende del tipo y la complejidad del proyecto. Una landing page suele entregarse más rápido que un sitio corporativo completo o una tienda online. El calendario se acuerda siempre en la propuesta.',
+        },
+        {
+          q: '¿Están incluidos el dominio y el hosting?',
+          a: 'Por defecto, el dominio y el hosting se contratan por separado a nombre del cliente, garantizando propiedad y control total. Te orientamos en la elección y apoyamos la configuración según la propuesta.',
+        },
+        {
+          q: '¿Cómo funciona el mantenimiento tras la entrega?',
+          a: 'Ofrecemos soporte según el servicio contratado. Si necesitas actualizaciones recurrentes, mejoras o seguimiento técnico continuo, puedes optar por un plan de mantenimiento.',
+        },
+        {
+          q: '¿Puedo solicitar revisiones y cambios?',
+          a: 'Sí. Las rondas de revisión forman parte de nuestro proceso para ajustes alineados con el alcance aprobado. Los cambios adicionales fuera del alcance inicial se presupuestan con total transparencia.',
+        },
+        {
+          q: '¿Los proyectos funcionan bien en móviles y tablets?',
+          a: 'Sí. Todos los sitios web, landing pages y tiendas online están diseñados de forma adaptable para ofrecer una lectura y navegación cómodas en móviles, tablets y ordenadores.',
+        },
+        {
+          q: '¿UB Designer atiende clientes en Europa?',
+          a: 'Sí. Atendemos empresas en Brasil y Europa de forma totalmente online, con comunicación en portugués, inglés y español y presupuestos en euros (€) o reales (R$).',
+        },
+      ],
+    },
+    contact: {
+      eyebrow: 'Contacto y presupuesto',
+      title: 'Cuéntanos sobre tu proyecto y solicita un presupuesto.',
+      subtitle:
+        'Completa los datos a continuación o contáctanos directamente por WhatsApp o correo. Respondemos con claridad sobre los próximos pasos, plazo estimado y propuesta.',
+      whatsappLabel: 'WhatsApp',
+      emailLabel: 'Correo profesional',
+      instagramLabel: 'Instagram',
+      instagramStatus: 'Próximamente',
+      locationLabel: 'Base',
+      internationalNote: 'Atención online en € y R$ para Brasil y Europa',
+      directWhatsAppCta: '¿Prefieres rapidez? Escríbenos por WhatsApp',
+      form: {
+        nameLabel: 'Nombre',
+        namePlaceholder: 'Tu nombre completo',
+        nameError: 'Por favor, indica tu nombre completo.',
+        companyLabel: 'Empresa',
+        companyPlaceholder: 'Nombre de la empresa o marca',
+        contactLabel: 'WhatsApp o correo electrónico',
+        contactPlaceholder: 'Ej.: +34 612 345 678 o tu@empresa.com',
+        contactError: 'Por favor, indica un correo válido o número de teléfono/WhatsApp.',
+        countryLabel: 'País',
+        countryOptions: [
+          'España',
+          'Portugal',
+          'Brasil',
+          'Reino Unido',
+          'Alemania',
+          'Francia',
+          'Italia',
+          'Otro país',
+        ],
+        serviceLabel: 'Servicio deseado',
+        currencyLabel: 'Moneda de la propuesta',
+        currencyAria: 'Seleccionar moneda del presupuesto',
+        budgetLabel: 'Presupuesto estimado',
+        budgetOptionsByCurrency: {
+          BRL: [
+            'Por definir en la propuesta',
+            'Hasta R$ 2.500',
+            'R$ 2.500 – R$ 5.000',
+            'R$ 5.000 – R$ 10.000',
+            'Más de R$ 10.000',
+          ],
+          EUR: [
+            'Por definir en la propuesta',
+            'Hasta € 450',
+            '€ 450 – € 900',
+            '€ 900 – € 1.800',
+            'Más de € 1.800',
+          ],
+        },
+        messageLabel: 'Descripción del proyecto',
+        messagePlaceholder:
+          'Describe tu objetivo, necesidades principales y plazo deseado.',
+        messageError: 'Describe brevemente el proyecto (mínimo 10 caracteres).',
+        submit: 'Solicitar presupuesto',
+        successTitle: 'Solicitud lista para enviar',
+        successBody:
+          'Gracias, {name}. Hemos organizado toda la información de tu solicitud. Elige abajo cómo prefieres enviarla a UB Designer.',
+        sendWhatsApp: 'Enviar por WhatsApp',
+        sendEmail: 'Enviar por correo',
+        reset: 'Completar nuevo presupuesto',
+        summaryLabels: {
+          greeting: '¡Hola, UB Designer! Mi nombre es {name}.',
+          company: 'Empresa',
+          country: 'País',
+          contact: 'Contacto',
+          service: 'Servicio deseado',
+          currency: 'Moneda',
+          budget: 'Presupuesto estimado',
+          message: 'Descripción del proyecto',
+          subject: 'Presupuesto',
+        },
+      },
+    },
+    footer: {
+      description:
+        'Agencia de Diseño Digital, Desarrollo Web y Soluciones Creativas para empresas en Brasil y Europa.',
+      navTitle: 'Navegación',
+      servicesTitle: 'Servicios',
+      contactTitle: 'Contacto',
+      socialTitle: 'Redes e Idioma',
+      instagramText: 'Instagram · Próximamente',
+      privacy: 'Política de Privacidad',
+      terms: 'Términos de Uso',
+      rights: 'Todos los derechos reservados.',
+      region: 'Curitiba – Paraná – Brasil',
+    },
+    floatingWhatsAppAria: 'Habla con UB Designer por WhatsApp',
+    floatingWhatsAppLabel: 'WhatsApp',
+    legal: {
+      privacy: {
+        title: 'Política de Privacidad',
+        updated: 'Última actualización: 2027',
+        sections: [
+          {
+            heading: '1. Recopilación de información',
+            body: 'Este sitio web no almacena datos personales en una base de datos propia. Los datos del formulario se utilizan únicamente para preparar el mensaje que decides enviar voluntariamente por WhatsApp o correo (UBdesigner0@gmail.com).',
+          },
+          {
+            heading: '2. Uso de la información',
+            body: 'La información compartida en la atención se emplea exclusivamente para responder consultas, elaborar propuestas y ejecutar los servicios contratados con UB Designer.',
+          },
+          {
+            heading: '3. Preferencia de idioma y analítica opcional',
+            body: 'El navegador puede guardar localmente tu preferencia de idioma (portugués, inglés o español). Si se activan herramientas como Google Analytics en el dominio final, solo se registrarán métricas agregadas y anonimizadas respetando la privacidad del navegador.',
+          },
+          {
+            heading: '4. Contacto',
+            body: 'Para consultas sobre privacidad o datos enviados, contáctanos en UBdesigner0@gmail.com o WhatsApp +55 (41) 99623-4270.',
+          },
+        ],
+      },
+      terms: {
+        title: 'Términos de Uso',
+        updated: 'Última actualización: 2027',
+        sections: [
+          {
+            heading: '1. Finalidad',
+            body: 'Este sitio presenta información institucional, servicios, proceso de trabajo y demostraciones conceptuales de UB Designer para facilitar el contacto y la solicitud de presupuestos.',
+          },
+          {
+            heading: '2. Proyectos reales y conceptos',
+            body: 'Las demostraciones visuales y conceptos mostrados en el portafolio están claramente identificados como tales y no representan clientes reales ni garantías de resultados comerciales.',
+          },
+          {
+            heading: '3. Propuestas comerciales',
+            body: 'Alcance, plazos, pagos, revisiones, dominio, hosting y soporte se definen en la propuesta formal aprobada por ambas partes.',
+          },
+          {
+            heading: '4. Propiedad intelectual',
+            body: 'La marca UB Designer, los textos, el monograma y los diseños originales pertenecen a UB Designer y no pueden reproducirse sin autorización previa.',
+          },
+        ],
+      },
+      close: 'Cerrar',
     },
   },
 } as const;

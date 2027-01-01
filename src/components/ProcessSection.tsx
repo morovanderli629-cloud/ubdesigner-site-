@@ -14,7 +14,7 @@ export function ProcessSection({ language }: ProcessSectionProps) {
       id="processo"
       className="border-t border-[#E6E2EE] bg-[#F7F5FA] py-12 sm:py-14 lg:py-16"
     >
-      <div className="mx-auto max-w-6xl px-6 lg:px-8">
+      <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
         {/* 7-step workflow */}
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">

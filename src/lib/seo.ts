@@ -36,100 +36,114 @@ export const SEO_ROUTES: Record<SeoRouteId, RouteSeoConfig> = {
   home: {
     id: 'home',
     sectionId: 'inicio',
-    path: { pt: '/', en: '/en' },
+    path: { pt: '/', en: '/en', es: '/es' },
     title: {
       pt: 'UB Designer — Criação de Sites Profissionais e Web Design',
       en: 'UB Designer — Professional Website Design & Development',
+      es: 'UB Designer — Diseño Web Profesional y Desarrollo de Sitios',
     },
     description: {
       pt: 'Criação de sites profissionais, desenvolvimento de sites para empresas, web design e SEO em Curitiba para clientes no Brasil e na Europa. Peça seu orçamento.',
       en: 'Professional website design and website development from Curitiba for businesses in Brazil and Europe. Custom sites, e-commerce, and SEO. Request a quote.',
+      es: 'Diseño web profesional, creación de sitios web para empresas, tiendas online y SEO desde Curitiba para clientes en Brasil y Europa. Solicita presupuesto.',
     },
-    breadcrumbLabel: { pt: 'Início', en: 'Home' },
+    breadcrumbLabel: { pt: 'Início', en: 'Home', es: 'Inicio' },
   },
   about: {
     id: 'about',
     sectionId: 'sobre',
-    path: { pt: '/sobre', en: '/en/about' },
+    path: { pt: '/sobre', en: '/en/about', es: '/es/sobre' },
     title: {
       pt: 'Sobre a UB Designer — Agência Web em Curitiba',
       en: 'About UB Designer — Web Design Agency in Curitiba',
+      es: 'Sobre UB Designer — Agencia de Diseño Web en Curitiba',
     },
     description: {
       pt: 'Conheça a UB Designer, estúdio de web design profissional em Curitiba focado em criação de sites para empresas no Brasil e na Europa. Fale conosco.',
       en: 'Meet UB Designer, a web design agency based in Curitiba creating custom websites and digital experiences for businesses across Brazil and Europe.',
+      es: 'Conoce a UB Designer, agencia de diseño web en Curitiba enfocada en sitios profesionales y experiencias digitales para empresas en Brasil y Europa.',
     },
-    breadcrumbLabel: { pt: 'Sobre', en: 'About' },
+    breadcrumbLabel: { pt: 'Sobre', en: 'About', es: 'Nosotros' },
   },
   services: {
     id: 'services',
     sectionId: 'servicos',
-    path: { pt: '/servicos', en: '/en/services' },
+    path: { pt: '/servicos', en: '/en/services', es: '/es/servicios' },
     title: {
       pt: 'Serviços de Desenvolvimento de Sites e SEO | UB Designer',
       en: 'Website Development, Design & SEO Services | UB Designer',
+      es: 'Servicios de Desarrollo Web, Diseño y SEO | UB Designer',
     },
     description: {
       pt: 'Desenvolvimento de sites, landing pages, lojas virtuais, identidade visual e SEO técnico para empresas. Solicite uma proposta personalizada hoje.',
       en: 'Website development, landing pages, online stores, visual identity, and technical SEO tailored for growing companies. Request a clear quote today.',
+      es: 'Desarrollo de sitios web, landing pages, tiendas online, identidad visual y SEO técnico para empresas. Solicita una propuesta clara hoy.',
     },
-    breadcrumbLabel: { pt: 'Serviços', en: 'Services' },
+    breadcrumbLabel: { pt: 'Serviços', en: 'Services', es: 'Servicios' },
   },
   portfolio: {
     id: 'portfolio',
     sectionId: 'projetos',
-    path: { pt: '/projetos', en: '/en/portfolio' },
+    path: { pt: '/projetos', en: '/en/portfolio', es: '/es/portafolio' },
     title: {
       pt: 'Portfólio de Web Design Profissional | UB Designer',
       en: 'Website Design & Digital Portfolio | UB Designer',
+      es: 'Portafolio de Diseño Web Profesional | UB Designer',
     },
     description: {
       pt: 'Explore conceitos visuais de criação de sites profissionais, lojas virtuais, landing pages e identidade visual feitos para celular e computador.',
       en: 'Browse visual concepts for corporate websites, e-commerce stores, landing pages, and brand identity crafted for desktop, tablet, and mobile screens.',
+      es: 'Explora conceptos visuales de sitios web corporativos, tiendas online, landing pages e identidad visual diseñados para móvil, tablet y ordenador.',
     },
-    breadcrumbLabel: { pt: 'Portfólio', en: 'Portfolio' },
+    breadcrumbLabel: { pt: 'Portfólio', en: 'Portfolio', es: 'Portafolio' },
   },
   process: {
     id: 'process',
     sectionId: 'processo',
-    path: { pt: '/processo', en: '/en/process' },
+    path: { pt: '/processo', en: '/en/process', es: '/es/proceso' },
     title: {
       pt: 'Processo de Criação de Sites para Empresas | UB Designer',
       en: 'Our Website Development Process | UB Designer',
+      es: 'Proceso de Desarrollo Web para Empresas | UB Designer',
     },
     description: {
       pt: 'Veja como funciona nosso processo de criação de sites para empresas, do briefing e layout até a entrega com suporte transparente e prazos claros.',
       en: 'Learn how our website development workflow moves from discovery and strategy to responsive launch with transparent pricing and agreed timelines.',
+      es: 'Descubre cómo funciona nuestro proceso de desarrollo web, desde el análisis inicial hasta el lanzamiento adaptable con plazos y presupuestos claros.',
     },
-    breadcrumbLabel: { pt: 'Processo', en: 'Process' },
+    breadcrumbLabel: { pt: 'Processo', en: 'Process', es: 'Proceso' },
   },
   faq: {
     id: 'faq',
     sectionId: 'faq',
-    path: { pt: '/faq', en: '/en/faq' },
+    path: { pt: '/faq', en: '/en/faq', es: '/es/faq' },
     title: {
       pt: 'Dúvidas sobre Criação de Sites e Orçamento | UB Designer',
       en: 'Website Design & Development FAQ | UB Designer',
+      es: 'Preguntas Frecuentes sobre Diseño Web | UB Designer',
     },
     description: {
       pt: 'Respostas diretas sobre orçamento, prazos, domínio, hospedagem, revisões e desenvolvimento de sites para clientes em Curitiba, Brasil e Europa.',
       en: 'Clear answers about quotes, timelines, domains, hosting, revisions, and website design services for clients in Brazil, Curitiba, and Europe.',
+      es: 'Respuestas claras sobre presupuestos, plazos, dominio, hosting, revisiones y diseño web para clientes en Curitiba, Brasil y Europa.',
     },
-    breadcrumbLabel: { pt: 'Perguntas Frequentes', en: 'FAQ' },
+    breadcrumbLabel: { pt: 'Perguntas Frequentes', en: 'FAQ', es: 'Preguntas Frecuentes' },
   },
   contact: {
     id: 'contact',
     sectionId: 'contato',
-    path: { pt: '/contato', en: '/en/contact' },
+    path: { pt: '/contato', en: '/en/contact', es: '/es/contacto' },
     title: {
       pt: 'Orçamento de Site Profissional em Curitiba | UB Designer',
       en: 'Request a Website Design Quote | UB Designer',
+      es: 'Solicita Presupuesto de Diseño Web | UB Designer',
     },
     description: {
       pt: 'Solicite um orçamento para criação de sites profissionais ou web design em Curitiba, Brasil e Europa. Atendimento direto por WhatsApp ou e-mail.',
       en: 'Request a quote for website design or website development for your business in Brazil or Europe. Direct consultation via WhatsApp or email.',
+      es: 'Solicita un presupuesto para diseño o desarrollo de sitios web para tu empresa en Brasil o Europa. Atención directa por WhatsApp o correo.',
     },
-    breadcrumbLabel: { pt: 'Contato', en: 'Contact' },
+    breadcrumbLabel: { pt: 'Contato', en: 'Contact', es: 'Contacto' },
   },
 };
 
@@ -150,6 +164,9 @@ export function resolveRouteFromLocation(
     if (normalizePathname(entry.path.en) === normalized) {
       return { route: entry.id, language: 'en' };
     }
+    if (normalizePathname(entry.path.es) === normalized) {
+      return { route: entry.id, language: 'es' };
+    }
     if (normalizePathname(entry.path.pt) === normalized) {
       if (entry.id === 'home' && hash) {
         const cleanHash = hash.replace(/^#/, '').toLowerCase();
@@ -164,6 +181,9 @@ export function resolveRouteFromLocation(
 
   if (normalized === '/en-us' || normalized === '/en/') {
     return { route: 'home', language: 'en' };
+  }
+  if (normalized === '/es-es' || normalized === '/es/') {
+    return { route: 'home', language: 'es' };
   }
   if (normalized === '/portfolio') {
     return { route: 'portfolio', language: 'pt' };
@@ -229,6 +249,7 @@ export function buildStructuredData(route: SeoRouteId, language: Language) {
   const copy = SITE_COPY[language];
   const canonicalUrl = `${origin}${routeConfig.path[language]}`;
   const isPt = language === 'pt';
+  const isEs = language === 'es';
 
   const breadcrumbItems =
     route === 'home'
@@ -273,7 +294,9 @@ export function buildStructuredData(route: SeoRouteId, language: Language) {
         image: `${origin}/assets/og-ub-designer.jpg`,
         description: isPt
           ? 'Agência de web design profissional, criação de sites profissionais, desenvolvimento de sites para empresas, lojas virtuais e SEO em Curitiba, com atendimento online no Brasil e na Europa.'
-          : 'Professional website design and website development agency based in Curitiba, delivering custom corporate websites, landing pages, online stores, visual identity, and technical SEO across Brazil and Europe.',
+          : isEs
+            ? 'Agencia de diseño web profesional y desarrollo de sitios web con sede en Curitiba, creando webs corporativas, landing pages, tiendas online, identidad visual y SEO técnico para Brasil y Europa.'
+            : 'Professional website design and website development agency based in Curitiba, delivering custom corporate websites, landing pages, online stores, visual identity, and technical SEO across Brazil and Europe.',
         email: CONTACT.email,
         telephone: `+${CONTACT.whatsappNumber}`,
         address: {
@@ -299,17 +322,20 @@ export function buildStructuredData(route: SeoRouteId, language: Language) {
           { '@type': 'Country', name: 'Italy' },
           { '@type': 'Place', name: 'Europe' },
         ],
-        knowsLanguage: ['pt-BR', 'en'],
+        knowsLanguage: ['pt-BR', 'en', 'es'],
+        currenciesAccepted: 'BRL, EUR',
         knowsAbout: [
           'Criação de sites profissionais',
           'Desenvolvimento de sites',
-          'Criação de sites para empresas',
-          'Web design profissional',
+          'Desenvolvimento de lojas virtuais',
+          'Landing pages de alta conversão',
+          'Design e identidade digital',
+          'Otimização e modernização de sites',
+          'Soluções digitais para empresas',
           'Website design',
           'Website development',
-          'Landing Pages',
-          'E-commerce',
-          'Identidade visual',
+          'Diseño web profesional',
+          'Desarrollo de sitios web',
           'SEO técnico',
         ],
         contactPoint: [
@@ -318,7 +344,7 @@ export function buildStructuredData(route: SeoRouteId, language: Language) {
             contactType: 'customer service',
             telephone: `+${CONTACT.whatsappNumber}`,
             email: CONTACT.email,
-            availableLanguage: ['Portuguese', 'English'],
+            availableLanguage: ['Portuguese', 'English', 'Spanish'],
             areaServed: ['BR', 'PT', 'ES', 'GB', 'DE', 'FR', 'IT'],
           },
         ],
@@ -326,7 +352,9 @@ export function buildStructuredData(route: SeoRouteId, language: Language) {
           '@type': 'OfferCatalog',
           name: isPt
             ? 'Serviços de Web Design e Desenvolvimento'
-            : 'Website Design & Development Services',
+            : isEs
+              ? 'Servicios de Diseño y Desarrollo Web'
+              : 'Website Design & Development Services',
           itemListElement: copy.services.items.map((service) => ({
             '@type': 'Offer',
             itemOffered: {
@@ -345,7 +373,7 @@ export function buildStructuredData(route: SeoRouteId, language: Language) {
         url: origin,
         name: 'UB Designer',
         alternateName: 'UB Design',
-        inLanguage: ['pt-BR', 'en'],
+        inLanguage: ['pt-BR', 'en', 'es'],
         publisher: { '@id': `${origin}/#organization` },
       },
       {
@@ -354,7 +382,7 @@ export function buildStructuredData(route: SeoRouteId, language: Language) {
         url: canonicalUrl,
         name: routeConfig.title[language],
         description: routeConfig.description[language],
-        inLanguage: isPt ? 'pt-BR' : 'en',
+        inLanguage: isPt ? 'pt-BR' : isEs ? 'es' : 'en',
         isPartOf: { '@id': `${origin}/#website` },
         about: { '@id': `${origin}/#organization` },
         primaryImageOfPage: {
@@ -373,7 +401,7 @@ export function buildStructuredData(route: SeoRouteId, language: Language) {
       {
         '@type': 'FAQPage',
         '@id': `${origin}${SEO_ROUTES.faq.path[language]}#faq`,
-        inLanguage: isPt ? 'pt-BR' : 'en',
+        inLanguage: isPt ? 'pt-BR' : isEs ? 'es' : 'en',
         mainEntity: copy.faq.items.map((item) => ({
           '@type': 'Question',
           name: item.q,
@@ -397,9 +425,10 @@ export function applySeoMetadata(route: SeoRouteId, language: Language): void {
   const canonicalUrl = `${origin}${routeConfig.path[language]}`;
   const ptUrl = `${origin}${routeConfig.path.pt}`;
   const enUrl = `${origin}${routeConfig.path.en}`;
+  const esUrl = `${origin}${routeConfig.path.es}`;
   const ogImageUrl = `${origin}/assets/og-ub-designer.jpg`;
 
-  document.documentElement.lang = language === 'pt' ? 'pt-BR' : 'en';
+  document.documentElement.lang = language === 'pt' ? 'pt-BR' : language === 'es' ? 'es' : 'en';
   document.title = title;
 
   upsertMeta('name', 'description', description);
@@ -408,7 +437,9 @@ export function applySeoMetadata(route: SeoRouteId, language: Language): void {
     'keywords',
     language === 'pt'
       ? 'criação de sites profissionais, desenvolvimento de sites, criação de sites para empresas, web design profissional, website design, website development, UB Designer, Curitiba, Paraná, Brasil, Europa, SEO, lojas virtuais, landing pages'
-      : 'website design, website development, professional website creation, web design agency, corporate websites, UB Designer, Curitiba, Brazil, Europe, SEO, e-commerce, landing pages'
+      : language === 'es'
+        ? 'diseño web profesional, desarrollo de sitios web, creación de páginas web para empresas, tiendas online, landing pages, SEO, UB Designer, Curitiba, Brasil, Europa'
+        : 'website design, website development, professional website creation, web design agency, corporate websites, UB Designer, Curitiba, Brazil, Europe, SEO, e-commerce, landing pages'
   );
   upsertMeta('name', 'robots', 'index, follow, max-image-preview:large, max-snippet:-1');
   upsertMeta('name', 'author', 'UB Designer');
@@ -418,8 +449,11 @@ export function applySeoMetadata(route: SeoRouteId, language: Language): void {
   upsertMeta('property', 'og:title', title);
   upsertMeta('property', 'og:description', description);
   upsertMeta('property', 'og:url', canonicalUrl);
-  upsertMeta('property', 'og:locale', language === 'pt' ? 'pt_BR' : 'en_US');
-  upsertMeta('property', 'og:locale:alternate', language === 'pt' ? 'en_US' : 'pt_BR');
+  upsertMeta(
+    'property',
+    'og:locale',
+    language === 'pt' ? 'pt_BR' : language === 'es' ? 'es_ES' : 'en_US'
+  );
   upsertMeta('property', 'og:image', ogImageUrl);
   upsertMeta('property', 'og:image:width', '1200');
   upsertMeta('property', 'og:image:height', '630');
@@ -428,8 +462,24 @@ export function applySeoMetadata(route: SeoRouteId, language: Language): void {
     'og:image:alt',
     language === 'pt'
       ? 'UB Designer — Criação de sites profissionais e web design em Curitiba para Brasil e Europa'
-      : 'UB Designer — Professional website design and development from Curitiba for Brazil and Europe'
+      : language === 'es'
+        ? 'UB Designer — Diseño web profesional y desarrollo de sitios para Brasil y Europa'
+        : 'UB Designer — Professional website design and development from Curitiba for Brazil and Europe'
   );
+
+  // Sync alternate og:locale tags cleanly
+  document.head.querySelectorAll('meta[property="og:locale:alternate"]').forEach((node) => {
+    node.remove();
+  });
+  const allLocales = ['pt_BR', 'en_US', 'es_ES'];
+  const currentLocale = language === 'pt' ? 'pt_BR' : language === 'es' ? 'es_ES' : 'en_US';
+  for (const altLocale of allLocales) {
+    if (altLocale === currentLocale) continue;
+    const meta = document.createElement('meta');
+    meta.setAttribute('property', 'og:locale:alternate');
+    meta.setAttribute('content', altLocale);
+    document.head.appendChild(meta);
+  }
 
   upsertMeta('name', 'twitter:card', 'summary_large_image');
   upsertMeta('name', 'twitter:title', title);
@@ -444,6 +494,7 @@ export function applySeoMetadata(route: SeoRouteId, language: Language): void {
   upsertLink('canonical', canonicalUrl);
   upsertLink('alternate', ptUrl, { hreflang: 'pt-BR' });
   upsertLink('alternate', enUrl, { hreflang: 'en' });
+  upsertLink('alternate', esUrl, { hreflang: 'es' });
   upsertLink('alternate', ptUrl, { hreflang: 'x-default' });
 
   const jsonLdScript = document.getElementById('ub-structured-data');

@@ -3,143 +3,227 @@
   xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml"
 >
-  <!-- Home (PT-BR / EN) -->
+  <!-- Home (PT-BR / EN / ES) -->
   <url>
     <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/" />
   </url>
   <url>
     <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/" />
+  </url>
+  <url>
+    <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/" />
   </url>
 
-  <!-- About / Sobre -->
+  <!-- About / Sobre / Nosotros -->
   <url>
     <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/sobre</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/sobre" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/sobre" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/sobre" />
   </url>
   <url>
     <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/about</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/sobre" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/sobre" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/sobre" />
+  </url>
+  <url>
+    <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/sobre</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/sobre" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/about" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/sobre" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/sobre" />
   </url>
 
-  <!-- Services / Serviços -->
+  <!-- Services / Serviços / Servicios -->
   <url>
     <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/servicos</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/servicos" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/services" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/servicios" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/servicos" />
   </url>
   <url>
     <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/services</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/servicos" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/services" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/servicios" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/servicos" />
+  </url>
+  <url>
+    <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/servicios</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/servicos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/services" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/servicios" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/servicos" />
   </url>
 
-  <!-- Portfolio / Projetos -->
+  <!-- Portfolio / Projetos / Portafolio -->
   <url>
     <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/projetos</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/projetos" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/portfolio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/portafolio" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/projetos" />
   </url>
   <url>
     <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/portfolio</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/projetos" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/portfolio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/portafolio" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/projetos" />
+  </url>
+  <url>
+    <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/portafolio</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/projetos" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/portfolio" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/portafolio" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/projetos" />
   </url>
 
-  <!-- Process / Processo -->
+  <!-- Process / Processo / Proceso -->
   <url>
     <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/processo</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/processo" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/process" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/proceso" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/processo" />
   </url>
   <url>
     <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/process</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.65</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/processo" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/process" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/proceso" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/processo" />
+  </url>
+  <url>
+    <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/proceso</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/processo" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/process" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/proceso" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/processo" />
   </url>
 
   <!-- FAQ -->
   <url>
     <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/faq</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/faq" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/faq" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/faq" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/faq" />
   </url>
   <url>
     <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/faq</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/faq" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/faq" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/faq" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/faq" />
+  </url>
+  <url>
+    <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/faq</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/faq" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/faq" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/faq" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/faq" />
   </url>
 
-  <!-- Contact / Contato -->
+  <!-- Contact / Contato / Contacto -->
   <url>
     <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/contato</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/contato" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/contacto" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/contato" />
   </url>
   <url>
     <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/contact</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/contato" />
     <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/contacto" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/contato" />
+  </url>
+  <url>
+    <loc>https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/contacto</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/contato" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/en/contact" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/es/contacto" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/contato" />
   </url>
 </urlset>

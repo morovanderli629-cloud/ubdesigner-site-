@@ -12,6 +12,7 @@ import {
   buildMailtoUrl,
   buildWhatsAppUrl,
   CONTACT,
+  Currency,
   Language,
   SITE_COPY,
 } from '../data/translations';
@@ -37,11 +38,20 @@ interface FormErrors {
   message?: string;
 }
 
+function defaultCurrencyForLanguage(language: Language): Currency {
+  return language === 'pt' ? 'BRL' : 'EUR';
+}
+
 export function Contact({ language }: ContactProps) {
   const copy = SITE_COPY[language].contact;
   const serviceOptions: string[] = SITE_COPY[language].services.items.map((s) => s.title);
   const countryOptions: string[] = [...copy.form.countryOptions];
-  const budgetOptions: string[] = [...copy.form.budgetOptions];
+
+  const [currency, setCurrency] = useState<Currency>(() =>
+    defaultCurrencyForLanguage(language)
+  );
+  const [currencyTouched, setCurrencyTouched] = useState(false);
+  const budgetOptions: string[] = [...copy.form.budgetOptionsByCurrency[currency]];
 
   const [form, setForm] = useState<FormState>({
     name: '',
@@ -60,13 +70,35 @@ export function Contact({ language }: ContactProps) {
   } | null>(null);
 
   useEffect(() => {
+    const nextCurrency = currencyTouched
+      ? currency
+      : defaultCurrencyForLanguage(language);
+    if (!currencyTouched && nextCurrency !== currency) {
+      setCurrency(nextCurrency);
+    }
+    const nextBudgets: string[] = [
+      ...SITE_COPY[language].contact.form.budgetOptionsByCurrency[nextCurrency],
+    ];
+    const nextCountries: string[] = [...SITE_COPY[language].contact.form.countryOptions];
+    const nextServices: string[] = SITE_COPY[language].services.items.map((s) => s.title);
+
     setForm((prev) => ({
       ...prev,
-      country: countryOptions.includes(prev.country) ? prev.country : countryOptions[0],
-      service: serviceOptions.includes(prev.service) ? prev.service : serviceOptions[0],
-      budget: budgetOptions.includes(prev.budget) ? prev.budget : budgetOptions[0],
+      country: nextCountries.includes(prev.country) ? prev.country : nextCountries[0],
+      service: nextServices.includes(prev.service) ? prev.service : nextServices[0],
+      budget: nextBudgets.includes(prev.budget) ? prev.budget : nextBudgets[0],
     }));
-  }, [language]);
+  }, [language, currency, currencyTouched]);
+
+  function handleCurrencyChange(next: Currency) {
+    setCurrencyTouched(true);
+    setCurrency(next);
+    const nextBudgets: string[] = [...copy.form.budgetOptionsByCurrency[next]];
+    setForm((prev) => ({
+      ...prev,
+      budget: nextBudgets[0],
+    }));
+  }
 
   function validate(values: FormState): FormErrors {
     const next: FormErrors = {};
@@ -92,41 +124,25 @@ export function Contact({ language }: ContactProps) {
     setErrors(validation);
     if (Object.keys(validation).length > 0) return;
 
+    const labels = copy.form.summaryLabels;
     const companyLine = form.company.trim()
-      ? language === 'pt'
-        ? `Empresa: ${form.company.trim()}`
-        : `Company: ${form.company.trim()}`
+      ? `${labels.company}: ${form.company.trim()}`
       : null;
 
-    const summaryText =
-      language === 'pt'
-        ? [
-            `Olá, UB Design! Meu nome é ${form.name.trim()}.`,
-            companyLine,
-            `País: ${form.country}`,
-            `Contato: ${form.contact.trim()}`,
-            `Serviço desejado: ${form.service}`,
-            `Orçamento estimado: ${form.budget}`,
-            `Descrição do projeto: ${form.message.trim()}`,
-          ]
-            .filter(Boolean)
-            .join('\n')
-        : [
-            `Hello UB Design! My name is ${form.name.trim()}.`,
-            companyLine,
-            `Country: ${form.country}`,
-            `Contact: ${form.contact.trim()}`,
-            `Service needed: ${form.service}`,
-            `Estimated budget: ${form.budget}`,
-            `Project description: ${form.message.trim()}`,
-          ]
-            .filter(Boolean)
-            .join('\n');
+    const summaryText = [
+      labels.greeting.replace('{name}', form.name.trim()),
+      companyLine,
+      `${labels.country}: ${form.country}`,
+      `${labels.contact}: ${form.contact.trim()}`,
+      `${labels.service}: ${form.service}`,
+      `${labels.currency}: ${currency === 'BRL' ? 'BRL (R$)' : 'EUR (€)'}`,
+      `${labels.budget}: ${form.budget}`,
+      `${labels.message}: ${form.message.trim()}`,
+    ]
+      .filter(Boolean)
+      .join('\n');
 
-    const subject =
-      language === 'pt'
-        ? `Orçamento — ${form.service}`
-        : `Quote request — ${form.service}`;
+    const subject = `${labels.subject} — ${form.service}`;
 
     setSubmittedPayload({
       name: form.name.trim(),
@@ -136,19 +152,20 @@ export function Contact({ language }: ContactProps) {
     trackEvent('generate_lead', {
       service: form.service,
       country: form.country,
+      currency,
       language,
     });
   }
 
   const inputBase =
-    'mt-2 block w-full rounded-lg border bg-white px-4 py-3 text-sm text-[#171725] placeholder:text-[#9692A3] transition-colors focus:border-[#7026C9] focus:ring-2 focus:ring-[#7026C9]/15 focus:outline-none';
+    'mt-2 block min-h-[46px] w-full rounded-lg border bg-white px-4 py-3 text-sm text-[#171725] placeholder:text-[#9692A3] transition-colors focus:border-[#7026C9] focus:ring-2 focus:ring-[#7026C9]/15 focus:outline-none';
 
   return (
     <section
       id="contato"
       className="border-t border-[#E6E2EE] bg-[#F7F5FA] py-12 sm:py-14 lg:py-16"
     >
-      <div className="mx-auto max-w-6xl px-6 lg:px-8">
+      <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
           {/* Direct contact details */}
           <motion.div
@@ -443,27 +460,57 @@ export function Contact({ language }: ContactProps) {
                   </div>
 
                   <div>
-                    <label
-                      htmlFor="contact-budget"
-                      className="block text-sm font-semibold text-[#171725]"
+                    <span className="block text-sm font-semibold text-[#171725]">
+                      {copy.form.currencyLabel}
+                    </span>
+                    <div
+                      role="group"
+                      aria-label={copy.form.currencyAria}
+                      className="mt-2 grid min-h-[46px] grid-cols-2 gap-1 rounded-lg border border-[#E6E2EE] bg-[#F7F5FA] p-1"
                     >
-                      {copy.form.budgetLabel}
-                    </label>
-                    <select
-                      id="contact-budget"
-                      value={form.budget}
-                      onChange={(e) =>
-                        setForm((prev) => ({ ...prev, budget: e.target.value }))
-                      }
-                      className={`${inputBase} border-[#E6E2EE]`}
-                    >
-                      {budgetOptions.map((option) => (
-                        <option key={option} value={option}>
-                          {option}
-                        </option>
-                      ))}
-                    </select>
+                      {(['BRL', 'EUR'] as const).map((code) => {
+                        const active = currency === code;
+                        return (
+                          <button
+                            key={code}
+                            type="button"
+                            aria-pressed={active}
+                            onClick={() => handleCurrencyChange(code)}
+                            className={`inline-flex min-h-[36px] items-center justify-center rounded-md text-xs font-semibold transition-all duration-150 whitespace-nowrap ${
+                              active
+                                ? 'bg-[#7026C9] text-white shadow-[0_1px_4px_rgba(80,22,155,0.22)]'
+                                : 'text-[#666477] hover:text-[#7026C9]'
+                            }`}
+                          >
+                            {code === 'BRL' ? 'BRL · R$' : 'EUR · €'}
+                          </button>
+                        );
+                      })}
+                    </div>
                   </div>
+                </div>
+
+                <div>
+                  <label
+                    htmlFor="contact-budget"
+                    className="block text-sm font-semibold text-[#171725]"
+                  >
+                    {copy.form.budgetLabel} ({currency === 'BRL' ? 'R$' : '€'})
+                  </label>
+                  <select
+                    id="contact-budget"
+                    value={form.budget}
+                    onChange={(e) =>
+                      setForm((prev) => ({ ...prev, budget: e.target.value }))
+                    }
+                    className={`${inputBase} border-[#E6E2EE] tabular-nums`}
+                  >
+                    {budgetOptions.map((option) => (
+                      <option key={option} value={option}>
+                        {option}
+                      </option>
+                    ))}
+                  </select>
                 </div>
 
                 <div>
@@ -509,6 +556,19 @@ export function Contact({ language }: ContactProps) {
                   <span>{copy.form.submit}</span>
                   <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 </button>
+
+                <div className="flex items-center justify-center border-t border-[#F1EEF7] pt-4">
+                  <a
+                    href={buildWhatsAppUrl(SITE_COPY[language].whatsappDefaultMsg)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => trackEvent('whatsapp_click', { location: 'contact_form_footer' })}
+                    className="inline-flex min-h-[40px] items-center gap-2 text-sm font-semibold text-[#1DA851] transition-colors hover:text-[#16843E]"
+                  >
+                    <MessageCircle className="h-4 w-4 shrink-0 text-[#25D366]" aria-hidden="true" />
+                    <span>{copy.directWhatsAppCta}</span>
+                  </a>
+                </div>
               </form>
             )}
           </motion.div>

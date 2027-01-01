@@ -54,7 +54,7 @@ export function Footer({
             <a
               href={SEO_ROUTES.home.path[language]}
               onClick={(e) => handleLinkClick(e, 'home')}
-              aria-label="UB Designer — Início"
+              aria-label={copy.brandHomeAria}
               className="inline-flex items-center"
             >
               <UbLogo size="lg" />
@@ -138,21 +138,32 @@ export function Footer({
             <h3 className="mt-7 font-display text-sm font-semibold text-white">
               {footer.socialTitle}
             </h3>
-            <div className="mt-3 inline-flex rounded-lg bg-white/10 p-0.5">
-              {(['pt', 'en'] as const).map((lang) => (
-                <button
-                  key={lang}
-                  type="button"
-                  onClick={() => onLanguageChange(lang)}
-                    className={`min-h-[32px] rounded-md px-3 text-xs font-semibold uppercase transition-colors ${
-                      language === lang
+            <div
+              role="group"
+              aria-label={copy.hero.selectLangAria}
+              className="mt-3 inline-flex rounded-lg bg-white/10 p-0.5"
+            >
+              {(['pt', 'en', 'es'] as const).map((lang) => {
+                const active = language === lang;
+                const fullName =
+                  lang === 'pt' ? 'Português' : lang === 'es' ? 'Español' : 'English';
+                return (
+                  <button
+                    key={lang}
+                    type="button"
+                    aria-pressed={active}
+                    aria-label={fullName}
+                    onClick={() => onLanguageChange(lang)}
+                    className={`min-h-[36px] min-w-[40px] rounded-md px-3 text-xs font-semibold uppercase transition-colors ${
+                      active
                         ? 'bg-[#7026C9] text-white shadow-[0_2px_8px_rgba(80,22,155,0.28)]'
                         : 'text-[#D2D2DF] hover:text-white'
                     }`}
-                >
-                  {lang}
-                </button>
-              ))}
+                  >
+                    {lang}
+                  </button>
+                );
+              })}
             </div>
           </div>
         </div>

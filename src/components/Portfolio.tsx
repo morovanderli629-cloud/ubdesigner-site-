@@ -53,7 +53,7 @@ export function Portfolio({ language }: PortfolioProps) {
       id="projetos"
       className="border-t border-[#E6E2EE] bg-white py-12 sm:py-14 lg:py-16"
     >
-      <div className="mx-auto max-w-6xl px-6 lg:px-8">
+      <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
             <p className="text-sm font-medium text-[#7026C9]">{copy.eyebrow}</p>
@@ -67,11 +67,7 @@ export function Portfolio({ language }: PortfolioProps) {
 
           <div
             role="tablist"
-            aria-label={
-              language === 'pt'
-                ? 'Filtrar projetos por categoria'
-                : 'Filter projects by category'
-            }
+            aria-label={copy.filterAria}
             className="flex flex-wrap items-center gap-1 rounded-xl border border-[#E6E2EE] bg-[#F7F5FA] p-1"
           >
             {CATEGORY_KEYS.map((key) => {
@@ -184,14 +180,10 @@ export function Portfolio({ language }: PortfolioProps) {
         <div className="mt-10 flex flex-col items-start justify-between gap-5 rounded-2xl border border-[#A77AE8]/25 bg-[#17182B] p-6 text-white shadow-[0_12px_32px_rgba(23,24,43,0.14)] sm:flex-row sm:items-center sm:p-8">
           <div className="max-w-xl">
             <h3 className="font-display text-xl font-bold tracking-tight text-white [text-wrap:balance]">
-              {language === 'pt'
-                ? 'Gostou do padrão visual? Podemos criar um projeto exclusivo para sua marca.'
-                : 'Like this visual standard? We can craft a custom project for your brand.'}
+              {copy.bannerTitle}
             </h3>
             <p className="mt-1.5 text-sm leading-relaxed text-white/80">
-              {language === 'pt'
-                ? 'Atendimento próximo pelo WhatsApp com proposta transparente de escopo, prazos e investimento.'
-                : 'Direct WhatsApp consultation with a transparent proposal on scope, timelines, and investment.'}
+              {copy.bannerBody}
             </p>
           </div>
           <a
@@ -316,7 +308,9 @@ export function Portfolio({ language }: PortfolioProps) {
                       href={buildWhatsAppUrl(
                         language === 'pt'
                           ? `Olá, UB Designer! Vi o ${copy.typeLabels[selectedProject.projectType].toLowerCase()} "${selectedProject.title.pt}" no portfólio e gostaria de solicitar um orçamento semelhante.`
-                          : `Hello UB Designer! I viewed "${selectedProject.title.en}" in your portfolio and would like to request a similar quote.`
+                          : language === 'es'
+                            ? `¡Hola, UB Designer! Vi el ${copy.typeLabels[selectedProject.projectType].toLowerCase()} "${selectedProject.title.es}" en el portafolio y me gustaría solicitar un presupuesto similar.`
+                            : `Hello UB Designer! I viewed "${selectedProject.title.en}" in your portfolio and would like to request a similar quote.`
                       )}
                       target="_blank"
                       rel="noopener noreferrer"

@@ -19,7 +19,7 @@ export function Testimonials({ language }: TestimonialsProps) {
 
   return (
     <section id="avaliacoes" className="bg-[#17182B] py-12 text-white sm:py-14 lg:py-16">
-      <div className="mx-auto max-w-6xl px-6 lg:px-8">
+      <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
         {/* International service highlight */}
         <div className="grid grid-cols-1 gap-8 border-b border-white/12 pb-12 lg:grid-cols-12 lg:items-center lg:gap-12">
           <motion.div
@@ -112,12 +112,7 @@ export function Testimonials({ language }: TestimonialsProps) {
               </a>
 
               <a
-                href={buildMailtoUrl(
-                  language === 'pt'
-                    ? 'Avaliação de cliente — UB Design'
-                    : 'Client review — UB Design',
-                  reviews.whatsappMsg
-                )}
+                href={buildMailtoUrl(reviews.emailSubject, reviews.whatsappMsg)}
                 className="inline-flex min-h-[42px] items-center gap-2 rounded-lg border border-white/25 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-white/10 whitespace-nowrap"
               >
                 <Mail className="h-4 w-4" aria-hidden="true" />

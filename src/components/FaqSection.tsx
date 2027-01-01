@@ -26,7 +26,7 @@ export function FaqSection({ language, onNavigate }: FaqSectionProps) {
       id="faq"
       className="border-t border-[#E6E2EE] bg-white py-12 sm:py-14 lg:py-16"
     >
-      <div className="mx-auto max-w-6xl px-6 lg:px-8">
+      <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-4">
             <p className="text-sm font-medium text-[#7026C9]">{copy.eyebrow}</p>
@@ -42,9 +42,7 @@ export function FaqSection({ language, onNavigate }: FaqSectionProps) {
                 onClick={(e) => handleLinkClick(e, 'contact')}
                 className="font-semibold text-[#7026C9] underline decoration-[#A77AE8]/60 underline-offset-4 transition-colors hover:text-[#50169B] hover:decoration-[#50169B]"
               >
-                {language === 'pt'
-                  ? 'Ir para o formulário de orçamento'
-                  : 'Go to quote request form'}
+                {copy.contactLink}
               </a>
             </p>
           </div>

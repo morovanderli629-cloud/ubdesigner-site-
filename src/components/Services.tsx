@@ -15,7 +15,7 @@ export function Services({ language }: ServicesProps) {
       id="servicos"
       className="border-t border-[#E6E2EE] bg-[#F7F5FA] py-12 sm:py-14 lg:py-16"
     >
-      <div className="mx-auto max-w-6xl px-6 lg:px-8">
+      <div className="mx-auto max-w-6xl px-5 sm:px-6 lg:px-8">
         <div className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div className="max-w-2xl">
             <p className="text-sm font-medium text-[#7026C9]">{copy.eyebrow}</p>
@@ -34,8 +34,10 @@ export function Services({ language }: ServicesProps) {
             const isFeatured = 'featured' in service && Boolean(service.featured);
             const whatsappText =
               language === 'pt'
-                ? `Olá, UB Design! Tenho interesse em "${service.title}" e gostaria de solicitar um orçamento.`
-                : `Hello UB Design! I am interested in "${service.title}" and would like to request a quote.`;
+                ? `Olá, UB Designer! Tenho interesse em "${service.title}" e gostaria de solicitar um orçamento.`
+                : language === 'es'
+                  ? `¡Hola, UB Designer! Me interesa "${service.title}" y me gustaría solicitar un presupuesto.`
+                  : `Hello UB Designer! I am interested in "${service.title}" and would like to request a quote.`;
 
             return (
               <motion.article
