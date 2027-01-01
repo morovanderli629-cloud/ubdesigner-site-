@@ -1,0 +1,6 @@
+{
+  "name": "UB Design",
+  "description": "Agência de design digital, desenvolvimento de sites e soluções criativas em Curitiba com atendimento no Brasil e na Europa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

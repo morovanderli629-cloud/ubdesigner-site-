@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Substitua pelo domínio próprio após conectar em produção e no Google Search Console
+Sitemap: https://ais-pre-xhv7lqkbsalhvr5wcfxtmu-206338097149.us-west2.run.app/sitemap.xml
